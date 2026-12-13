@@ -1,0 +1,88 @@
+export const presentationBeats = [
+  {
+    id: "critique",
+    index: "01",
+    seconds: 45,
+    title: "The product",
+    href: "/audit",
+    pageLabel: "Open the audit",
+    body: "The UAE homepage was measured. Android was opened signed out. An iPhone was opened signed in.",
+    points: [
+      "Android sign-in was refused. The account has too many devices.",
+      "The iPhone was signed in. Nothing was paid.",
+      "Home still opens on the membership pitch. On iOS, moods, places and Picked for You sit below it.",
+      "No dark theme was on the screens that were opened. Accessibility names the home hero, then breaks on a component. VoiceOver was not tested.",
+      "Distances were thousands of kilometres. A home card reads TEST Merchant. One About paragraph starts with <p>.",
+    ],
+  },
+  {
+    id: "foundations",
+    index: "02",
+    seconds: 45,
+    title: "Foundations",
+    href: "/foundations",
+    pageLabel: "Open the foundations",
+    body: "Tokens generate the CSS. Light paints follow the homepage. Dark mode and the product themes are proposals.",
+    points: [
+      "The action blue and the type sizes were measured on the public homepage.",
+      "The orange smiley is a mark, not small text.",
+      "Dark mode and the product themes are proposals.",
+    ],
+  },
+  {
+    id: "components",
+    index: "03",
+    seconds: 60,
+    title: "Components",
+    href: "/components",
+    pageLabel: "Open the components",
+    body: "Five components. The offer card follows the homepage phone picture. Names are samples.",
+    points: [
+      "Five components. The offer card follows the homepage phone picture.",
+      "The names and the distance are samples.",
+      "The dialog runs in the browser. Nothing is sent.",
+    ],
+  },
+  {
+    id: "platform",
+    index: "04",
+    seconds: 45,
+    title: "Platforms",
+    href: "/platform",
+    pageLabel: "Open platforms",
+    body: "One redeem decision. The web dialog runs. iOS and Android are sketches.",
+    points: [
+      "One redeem decision, drawn for web, iOS and Android.",
+      "The web dialog runs. The iOS and Android columns are sketches.",
+    ],
+  },
+  {
+    id: "motion",
+    index: "05",
+    seconds: 45,
+    title: "Motion",
+    href: "/motion",
+    pageLabel: "Open motion",
+    body: "Motion fades. GSAP moves. Reduced motion stays put.",
+    points: [
+      "Motion fades. GSAP moves. They do not share an element.",
+      "Reduced motion stays put.",
+    ],
+  },
+  {
+    id: "journey",
+    index: "06",
+    seconds: 60,
+    title: "Journey",
+    href: "/journey",
+    pageLabel: "Open the journey",
+    body: "Discovery, merchant, offer, feedback. Sample places. Still a proposal.",
+    points: [
+      "Discovery, a place, one offer, then feedback.",
+      "The places are samples. Nothing is sent.",
+      "This path is still a proposal.",
+    ],
+  },
+] as const;
+
+export const presentationTotalSeconds = presentationBeats.reduce((sum, beat) => sum + beat.seconds, 0);

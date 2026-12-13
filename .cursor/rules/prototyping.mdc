@@ -1,0 +1,18 @@
+---
+description: Prototype screens from the existing Marquee Figma components
+alwaysApply: true
+---
+
+# Prototyping
+
+When a designer asks for a screen, a flow, or a prototype, assemble it in Figma from the Marquee components that already exist. The file is Entertainer Design Lab, key PoZ9KqljanQhWxm02gBrfl. Put the work on the Prototypes page. Leave the component pages alone.
+
+- Instance Marquee Card, Image, Heading, Text, Status, Chip, Filter, Button and Dialog. Do not draw a new component, and do not detach an instance.
+- Marquee Card has a Children slot. Put Marquee Image in it, then a layout frame of Marquee Heading and Marquee Text. Marquee Filter has a Chips slot for Marquee Chip.
+- Set the variant and the text properties. Heading uses its Text property. Button, Chip, Status, Filter and Dialog use their label properties. Marquee Text has no text property, so set the text layer inside the instance.
+- Colour is a mode on the frame: Light, Dark, Consumer, Premium or Partner. Do not repaint the instances.
+- Copy comes from `components/product/specimens.ts`. Places stay illustrative. Name the frame as proposed.
+- A layout frame inside a slot may hold the instances. It is not a new component.
+- Storybook shows one component. A prototype is the Figma frame.
+
+A request such as “show the offer in dark mode” is a frame on Prototypes, mode Dark, the specimen card, the specimen filter and a Redeem button.

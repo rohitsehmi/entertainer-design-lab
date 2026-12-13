@@ -1,0 +1,32 @@
+<!-- Uncompiled. dark lab colours. Not an Android resource build, and not The ENTERTAINER’s production tokens. -->
+<resources>
+  <color name="colorBgCanvas">#161616</color>
+  <color name="colorBgSurface">#1F1F1F</color>
+  <color name="colorBgRaised">#2A2A2A</color>
+  <color name="colorBgInverse">#FFFFFF</color>
+  <color name="colorBgScrim">rgb(40 40 40 / 0.64)</color>
+  <color name="colorTextPrimary">#FFFFFF</color>
+  <color name="colorTextSecondary">#A3A3A3</color>
+  <color name="colorTextInverse">#282828</color>
+  <color name="colorTextOnAction">#FFFFFF</color>
+  <color name="colorTextLink">#FFFFFF</color>
+  <color name="colorTextDisabled">#9A9A9A</color>
+  <color name="colorBorderDefault">#2E2E2E</color>
+  <color name="colorBorderStrong">#6E6E6E</color>
+  <color name="colorActionPrimary">#0866FF</color>
+  <color name="colorActionPrimaryHover">#0056D6</color>
+  <color name="colorActionPrimaryPressed">#0047B5</color>
+  <color name="colorFocusRing">#0866FF</color>
+  <color name="colorAccent">#FFA400</color>
+  <color name="colorStatusSuccess">#5DCAA0</color>
+  <color name="colorStatusSuccessSurface">#163028</color>
+  <color name="colorStatusWarning">#E7C48A</color>
+  <color name="colorStatusWarningSurface">#2A2418</color>
+  <color name="colorStatusError">#F0B4AE</color>
+  <color name="colorStatusErrorSurface">#2C1C1C</color>
+  <color name="colorDisabledBg">#161616</color>
+  <color name="colorDisabledBorder">#6E6E6E</color>
+  <color name="colorElevation1">rgb(0 0 0 / 0.4)</color>
+  <color name="colorElevation2">rgb(0 0 0 / 0.36)</color>
+  <color name="colorElevation3">rgb(0 0 0 / 0.48)</color>
+</resources>

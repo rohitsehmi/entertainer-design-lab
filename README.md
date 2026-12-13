@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# marquee.
 
-## Getting Started
+An independent design system concept for The ENTERTAINER, by Rohit Sehmi / Deesyn. Designed for experiences worth repeating. It is not an official product, and it does not document their internal design system. Encore is Spotify’s design system, so this lab is named Marquee. The trademark has not been checked.
 
-First, run the development server:
+The master brief is the source of truth for scope. [BUILD_LOG.md](BUILD_LOG.md) is the status. [DECISIONS.md](DECISIONS.md) records why. [SOURCES.md](SOURCES.md) records what was actually seen. [DESIGN.md](DESIGN.md) describes this lab’s interface.
+
+## Run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000. The presentation is at http://localhost:3000/present. Storybook is `npm run storybook`, on port 6006. It uses the same components and the same CSS.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+`npm run dev` and `npm run build` emit the CSS variables, the DTCG file, and the uncompiled iOS and Android names before they start. Edit tokens in `foundations/tokens` and `foundations/themes`, then run `npm run tokens` if you need the files without starting the app.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Check
 
-## Learn More
+```bash
+npm test
+npm run typecheck
+npm run lint
+```
 
-To learn more about Next.js, take a look at the following resources:
+`npm test` checks contrast and checks that the generated files match the TypeScript source. `npm run test:e2e` runs Playwright and axe against the local server. The results in BUILD_LOG are the ones that were actually run. Axe is not a certification.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Stack
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Next.js 16, React 19, TypeScript, Tailwind 4. Tokens are CSS custom properties generated from TypeScript. Lucide supplies the small chrome icons. GSAP translates in the motion lab. Motion fades. They do not share an element. Radix is not installed. The dialog uses the browser’s native dialog element.
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The site asks search engines not to index it. `robots.txt` disallows the whole site, and the pages send `noindex, nofollow`. Leave both in place on any deployment.

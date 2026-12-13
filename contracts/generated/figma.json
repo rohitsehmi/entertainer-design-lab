@@ -1,0 +1,1145 @@
+{
+  "fileKey": "PoZ9KqljanQhWxm02gBrfl",
+  "components": [
+    {
+      "name": "Marquee Button",
+      "page": "Button",
+      "variantCount": 24,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Appearance",
+          "type": "VARIANT",
+          "values": [
+            "Primary",
+            "Secondary",
+            "Tertiary"
+          ]
+        },
+        {
+          "name": "Disabled",
+          "type": "VARIANT",
+          "values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "values": [
+            "M",
+            "S"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "values": [
+            "Rest",
+            "Hover",
+            "Active"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marquee Card",
+      "page": "Card",
+      "variantCount": 20,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Appearance",
+          "type": "VARIANT",
+          "values": [
+            "Neutral",
+            "Positive",
+            "Warning",
+            "Critical"
+          ]
+        },
+        {
+          "name": "Children",
+          "type": "SLOT"
+        },
+        {
+          "name": "Disabled",
+          "type": "VARIANT",
+          "values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "values": [
+            "Rest",
+            "Hover",
+            "Focus",
+            "Active"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marquee Chip",
+      "page": "Chip",
+      "variantCount": 5,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Disabled",
+          "type": "VARIANT",
+          "values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Selected",
+          "type": "VARIANT",
+          "values": [
+            "False",
+            "True"
+          ]
+        },
+        {
+          "name": "State",
+          "type": "VARIANT",
+          "values": [
+            "Rest",
+            "Hover",
+            "Focus"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marquee Dialog",
+      "page": "Dialog",
+      "variantCount": 6,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Body",
+          "type": "TEXT"
+        },
+        {
+          "name": "Error",
+          "type": "TEXT"
+        },
+        {
+          "name": "Presentation",
+          "type": "VARIANT",
+          "values": [
+            "Dialog",
+            "Sheet"
+          ]
+        },
+        {
+          "name": "Status",
+          "type": "VARIANT",
+          "values": [
+            "Idle",
+            "Loading",
+            "Error"
+          ]
+        },
+        {
+          "name": "Title",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Marquee Filter",
+      "page": "Filter group",
+      "variantCount": 1,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Chips",
+          "type": "SLOT"
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Marquee Heading",
+      "page": "Card",
+      "variantCount": 4,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Appearance",
+          "type": "VARIANT",
+          "values": [
+            "Headline S",
+            "Headline XL",
+            "Headline L",
+            "Headline M"
+          ]
+        },
+        {
+          "name": "Color",
+          "type": "VARIANT",
+          "values": [
+            "On surface"
+          ]
+        },
+        {
+          "name": "Text",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Marquee Image",
+      "page": "Image",
+      "variantCount": 12,
+      "imageHash": "c55694632bff4d6ffe69bfb6638b50a194815411",
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Radius",
+          "type": "VARIANT",
+          "values": [
+            "None",
+            "XL",
+            "Max"
+          ]
+        },
+        {
+          "name": "Ratio",
+          "type": "VARIANT",
+          "values": [
+            "16:9",
+            "4:3",
+            "3:2",
+            "1:1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Marquee Status",
+      "page": "Status",
+      "variantCount": 4,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Appearance",
+          "type": "VARIANT",
+          "values": [
+            "Neutral",
+            "Positive",
+            "Warning",
+            "Critical"
+          ]
+        },
+        {
+          "name": "Label",
+          "type": "TEXT"
+        }
+      ]
+    },
+    {
+      "name": "Marquee Text",
+      "page": "Card",
+      "variantCount": 3,
+      "imageHash": null,
+      "properties": [
+        {
+          "name": "A11y label",
+          "type": "TEXT"
+        },
+        {
+          "name": "Color",
+          "type": "VARIANT",
+          "values": [
+            "On surface variant"
+          ]
+        },
+        {
+          "name": "Size",
+          "type": "VARIANT",
+          "values": [
+            "400",
+            "300",
+            "200"
+          ]
+        },
+        {
+          "name": "Weight",
+          "type": "VARIANT",
+          "values": [
+            "Regular",
+            "Medium"
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": [
+    {
+      "name": "border/width/1",
+      "web": "var(--border-width-1)",
+      "android": "borderWidth1",
+      "ios": "Marquee.border.width.1"
+    },
+    {
+      "name": "border/width/2",
+      "web": "var(--border-width-2)",
+      "android": "borderWidth2",
+      "ios": "Marquee.border.width.2"
+    },
+    {
+      "name": "color/accent",
+      "web": "var(--color-accent)",
+      "android": "colorAccent",
+      "ios": "Marquee.color.accent"
+    },
+    {
+      "name": "color/action/primary",
+      "web": "var(--color-action-primary)",
+      "android": "colorActionPrimary",
+      "ios": "Marquee.color.action.primary"
+    },
+    {
+      "name": "color/action/primary-hover",
+      "web": "var(--color-action-primary-hover)",
+      "android": "colorActionPrimaryHover",
+      "ios": "Marquee.color.action.primary.hover"
+    },
+    {
+      "name": "color/action/primary-pressed",
+      "web": "var(--color-action-primary-pressed)",
+      "android": "colorActionPrimaryPressed",
+      "ios": "Marquee.color.action.primary.pressed"
+    },
+    {
+      "name": "color/bg/canvas",
+      "web": "var(--color-bg-canvas)",
+      "android": "colorBgCanvas",
+      "ios": "Marquee.color.bg.canvas"
+    },
+    {
+      "name": "color/bg/inverse",
+      "web": "var(--color-bg-inverse)",
+      "android": "colorBgInverse",
+      "ios": "Marquee.color.bg.inverse"
+    },
+    {
+      "name": "color/bg/raised",
+      "web": "var(--color-bg-raised)",
+      "android": "colorBgRaised",
+      "ios": "Marquee.color.bg.raised"
+    },
+    {
+      "name": "color/bg/scrim",
+      "web": "var(--color-bg-scrim)",
+      "android": "colorBgScrim",
+      "ios": "Marquee.color.bg.scrim"
+    },
+    {
+      "name": "color/bg/surface",
+      "web": "var(--color-bg-surface)",
+      "android": "colorBgSurface",
+      "ios": "Marquee.color.bg.surface"
+    },
+    {
+      "name": "color/border/default",
+      "web": "var(--color-border-default)",
+      "android": "colorBorderDefault",
+      "ios": "Marquee.color.border.default"
+    },
+    {
+      "name": "color/border/strong",
+      "web": "var(--color-border-strong)",
+      "android": "colorBorderStrong",
+      "ios": "Marquee.color.border.strong"
+    },
+    {
+      "name": "color/disabled/bg",
+      "web": "var(--color-disabled-bg)",
+      "android": "colorDisabledBg",
+      "ios": "Marquee.color.disabled.bg"
+    },
+    {
+      "name": "color/disabled/border",
+      "web": "var(--color-disabled-border)",
+      "android": "colorDisabledBorder",
+      "ios": "Marquee.color.disabled.border"
+    },
+    {
+      "name": "color/elevation/1",
+      "web": "var(--color-elevation-1)",
+      "android": "colorElevation1",
+      "ios": "Marquee.color.elevation.1"
+    },
+    {
+      "name": "color/elevation/2",
+      "web": "var(--color-elevation-2)",
+      "android": "colorElevation2",
+      "ios": "Marquee.color.elevation.2"
+    },
+    {
+      "name": "color/elevation/3",
+      "web": "var(--color-elevation-3)",
+      "android": "colorElevation3",
+      "ios": "Marquee.color.elevation.3"
+    },
+    {
+      "name": "color/focus/ring",
+      "web": "var(--color-focus-ring)",
+      "android": "colorFocusRing",
+      "ios": "Marquee.color.focus.ring"
+    },
+    {
+      "name": "color/status/error",
+      "web": "var(--color-status-error)",
+      "android": "colorStatusError",
+      "ios": "Marquee.color.status.error"
+    },
+    {
+      "name": "color/status/error-surface",
+      "web": "var(--color-status-error-surface)",
+      "android": "colorStatusErrorSurface",
+      "ios": "Marquee.color.status.error.surface"
+    },
+    {
+      "name": "color/status/success",
+      "web": "var(--color-status-success)",
+      "android": "colorStatusSuccess",
+      "ios": "Marquee.color.status.success"
+    },
+    {
+      "name": "color/status/success-surface",
+      "web": "var(--color-status-success-surface)",
+      "android": "colorStatusSuccessSurface",
+      "ios": "Marquee.color.status.success.surface"
+    },
+    {
+      "name": "color/status/warning",
+      "web": "var(--color-status-warning)",
+      "android": "colorStatusWarning",
+      "ios": "Marquee.color.status.warning"
+    },
+    {
+      "name": "color/status/warning-surface",
+      "web": "var(--color-status-warning-surface)",
+      "android": "colorStatusWarningSurface",
+      "ios": "Marquee.color.status.warning.surface"
+    },
+    {
+      "name": "color/text/disabled",
+      "web": "var(--color-text-disabled)",
+      "android": "colorTextDisabled",
+      "ios": "Marquee.color.text.disabled"
+    },
+    {
+      "name": "color/text/inverse",
+      "web": "var(--color-text-inverse)",
+      "android": "colorTextInverse",
+      "ios": "Marquee.color.text.inverse"
+    },
+    {
+      "name": "color/text/link",
+      "web": "var(--color-text-link)",
+      "android": "colorTextLink",
+      "ios": "Marquee.color.text.link"
+    },
+    {
+      "name": "color/text/on-action",
+      "web": "var(--color-text-on-action)",
+      "android": "colorTextOnAction",
+      "ios": "Marquee.color.text.on.action"
+    },
+    {
+      "name": "color/text/primary",
+      "web": "var(--color-text-primary)",
+      "android": "colorTextPrimary",
+      "ios": "Marquee.color.text.primary"
+    },
+    {
+      "name": "color/text/secondary",
+      "web": "var(--color-text-secondary)",
+      "android": "colorTextSecondary",
+      "ios": "Marquee.color.text.secondary"
+    },
+    {
+      "name": "primitive/accent",
+      "web": "var(--primitive-accent)",
+      "android": "primitiveAccent",
+      "ios": "Marquee.primitive.accent"
+    },
+    {
+      "name": "primitive/action",
+      "web": "var(--primitive-action)",
+      "android": "primitiveAction",
+      "ios": "Marquee.primitive.action"
+    },
+    {
+      "name": "primitive/action-hover",
+      "web": "var(--primitive-action-hover)",
+      "android": "primitiveActionHover",
+      "ios": "Marquee.primitive.action.hover"
+    },
+    {
+      "name": "primitive/action-pressed",
+      "web": "var(--primitive-action-pressed)",
+      "android": "primitiveActionPressed",
+      "ios": "Marquee.primitive.action.pressed"
+    },
+    {
+      "name": "primitive/border",
+      "web": "var(--primitive-border)",
+      "android": "primitiveBorder",
+      "ios": "Marquee.primitive.border"
+    },
+    {
+      "name": "primitive/border-strong",
+      "web": "var(--primitive-border-strong)",
+      "android": "primitiveBorderStrong",
+      "ios": "Marquee.primitive.border.strong"
+    },
+    {
+      "name": "primitive/canvas",
+      "web": "var(--primitive-canvas)",
+      "android": "primitiveCanvas",
+      "ios": "Marquee.primitive.canvas"
+    },
+    {
+      "name": "primitive/consumer/action",
+      "web": "var(--primitive-consumer-action)",
+      "android": "primitiveConsumerAction",
+      "ios": "Marquee.primitive.consumer.action"
+    },
+    {
+      "name": "primitive/consumer/action-hover",
+      "web": "var(--primitive-consumer-action-hover)",
+      "android": "primitiveConsumerActionHover",
+      "ios": "Marquee.primitive.consumer.action.hover"
+    },
+    {
+      "name": "primitive/consumer/border",
+      "web": "var(--primitive-consumer-border)",
+      "android": "primitiveConsumerBorder",
+      "ios": "Marquee.primitive.consumer.border"
+    },
+    {
+      "name": "primitive/consumer/border-strong",
+      "web": "var(--primitive-consumer-border-strong)",
+      "android": "primitiveConsumerBorderStrong",
+      "ios": "Marquee.primitive.consumer.border.strong"
+    },
+    {
+      "name": "primitive/consumer/canvas",
+      "web": "var(--primitive-consumer-canvas)",
+      "android": "primitiveConsumerCanvas",
+      "ios": "Marquee.primitive.consumer.canvas"
+    },
+    {
+      "name": "primitive/consumer/ink",
+      "web": "var(--primitive-consumer-ink)",
+      "android": "primitiveConsumerInk",
+      "ios": "Marquee.primitive.consumer.ink"
+    },
+    {
+      "name": "primitive/consumer/mark",
+      "web": "var(--primitive-consumer-mark)",
+      "android": "primitiveConsumerMark",
+      "ios": "Marquee.primitive.consumer.mark"
+    },
+    {
+      "name": "primitive/consumer/secondary",
+      "web": "var(--primitive-consumer-secondary)",
+      "android": "primitiveConsumerSecondary",
+      "ios": "Marquee.primitive.consumer.secondary"
+    },
+    {
+      "name": "primitive/consumer/surface",
+      "web": "var(--primitive-consumer-surface)",
+      "android": "primitiveConsumerSurface",
+      "ios": "Marquee.primitive.consumer.surface"
+    },
+    {
+      "name": "primitive/dark/action-hover",
+      "web": "var(--primitive-dark-action-hover)",
+      "android": "primitiveDarkActionHover",
+      "ios": "Marquee.primitive.dark.action.hover"
+    },
+    {
+      "name": "primitive/dark/action-pressed",
+      "web": "var(--primitive-dark-action-pressed)",
+      "android": "primitiveDarkActionPressed",
+      "ios": "Marquee.primitive.dark.action.pressed"
+    },
+    {
+      "name": "primitive/dark/border",
+      "web": "var(--primitive-dark-border)",
+      "android": "primitiveDarkBorder",
+      "ios": "Marquee.primitive.dark.border"
+    },
+    {
+      "name": "primitive/dark/border-strong",
+      "web": "var(--primitive-dark-border-strong)",
+      "android": "primitiveDarkBorderStrong",
+      "ios": "Marquee.primitive.dark.border.strong"
+    },
+    {
+      "name": "primitive/dark/canvas",
+      "web": "var(--primitive-dark-canvas)",
+      "android": "primitiveDarkCanvas",
+      "ios": "Marquee.primitive.dark.canvas"
+    },
+    {
+      "name": "primitive/dark/disabled",
+      "web": "var(--primitive-dark-disabled)",
+      "android": "primitiveDarkDisabled",
+      "ios": "Marquee.primitive.dark.disabled"
+    },
+    {
+      "name": "primitive/dark/error",
+      "web": "var(--primitive-dark-error)",
+      "android": "primitiveDarkError",
+      "ios": "Marquee.primitive.dark.error"
+    },
+    {
+      "name": "primitive/dark/error-surface",
+      "web": "var(--primitive-dark-error-surface)",
+      "android": "primitiveDarkErrorSurface",
+      "ios": "Marquee.primitive.dark.error.surface"
+    },
+    {
+      "name": "primitive/dark/raised",
+      "web": "var(--primitive-dark-raised)",
+      "android": "primitiveDarkRaised",
+      "ios": "Marquee.primitive.dark.raised"
+    },
+    {
+      "name": "primitive/dark/secondary",
+      "web": "var(--primitive-dark-secondary)",
+      "android": "primitiveDarkSecondary",
+      "ios": "Marquee.primitive.dark.secondary"
+    },
+    {
+      "name": "primitive/dark/success",
+      "web": "var(--primitive-dark-success)",
+      "android": "primitiveDarkSuccess",
+      "ios": "Marquee.primitive.dark.success"
+    },
+    {
+      "name": "primitive/dark/success-surface",
+      "web": "var(--primitive-dark-success-surface)",
+      "android": "primitiveDarkSuccessSurface",
+      "ios": "Marquee.primitive.dark.success.surface"
+    },
+    {
+      "name": "primitive/dark/surface",
+      "web": "var(--primitive-dark-surface)",
+      "android": "primitiveDarkSurface",
+      "ios": "Marquee.primitive.dark.surface"
+    },
+    {
+      "name": "primitive/dark/warning",
+      "web": "var(--primitive-dark-warning)",
+      "android": "primitiveDarkWarning",
+      "ios": "Marquee.primitive.dark.warning"
+    },
+    {
+      "name": "primitive/dark/warning-surface",
+      "web": "var(--primitive-dark-warning-surface)",
+      "android": "primitiveDarkWarningSurface",
+      "ios": "Marquee.primitive.dark.warning.surface"
+    },
+    {
+      "name": "primitive/disabled-text",
+      "web": "var(--primitive-disabled-text)",
+      "android": "primitiveDisabledText",
+      "ios": "Marquee.primitive.disabled.text"
+    },
+    {
+      "name": "primitive/error",
+      "web": "var(--primitive-error)",
+      "android": "primitiveError",
+      "ios": "Marquee.primitive.error"
+    },
+    {
+      "name": "primitive/error-surface",
+      "web": "var(--primitive-error-surface)",
+      "android": "primitiveErrorSurface",
+      "ios": "Marquee.primitive.error.surface"
+    },
+    {
+      "name": "primitive/ink",
+      "web": "var(--primitive-ink)",
+      "android": "primitiveInk",
+      "ios": "Marquee.primitive.ink"
+    },
+    {
+      "name": "primitive/partner/action",
+      "web": "var(--primitive-partner-action)",
+      "android": "primitivePartnerAction",
+      "ios": "Marquee.primitive.partner.action"
+    },
+    {
+      "name": "primitive/partner/action-hover",
+      "web": "var(--primitive-partner-action-hover)",
+      "android": "primitivePartnerActionHover",
+      "ios": "Marquee.primitive.partner.action.hover"
+    },
+    {
+      "name": "primitive/partner/border",
+      "web": "var(--primitive-partner-border)",
+      "android": "primitivePartnerBorder",
+      "ios": "Marquee.primitive.partner.border"
+    },
+    {
+      "name": "primitive/partner/border-strong",
+      "web": "var(--primitive-partner-border-strong)",
+      "android": "primitivePartnerBorderStrong",
+      "ios": "Marquee.primitive.partner.border.strong"
+    },
+    {
+      "name": "primitive/partner/canvas",
+      "web": "var(--primitive-partner-canvas)",
+      "android": "primitivePartnerCanvas",
+      "ios": "Marquee.primitive.partner.canvas"
+    },
+    {
+      "name": "primitive/partner/ink",
+      "web": "var(--primitive-partner-ink)",
+      "android": "primitivePartnerInk",
+      "ios": "Marquee.primitive.partner.ink"
+    },
+    {
+      "name": "primitive/partner/secondary",
+      "web": "var(--primitive-partner-secondary)",
+      "android": "primitivePartnerSecondary",
+      "ios": "Marquee.primitive.partner.secondary"
+    },
+    {
+      "name": "primitive/partner/surface",
+      "web": "var(--primitive-partner-surface)",
+      "android": "primitivePartnerSurface",
+      "ios": "Marquee.primitive.partner.surface"
+    },
+    {
+      "name": "primitive/premium/accent",
+      "web": "var(--primitive-premium-accent)",
+      "android": "primitivePremiumAccent",
+      "ios": "Marquee.primitive.premium.accent"
+    },
+    {
+      "name": "primitive/premium/border",
+      "web": "var(--primitive-premium-border)",
+      "android": "primitivePremiumBorder",
+      "ios": "Marquee.primitive.premium.border"
+    },
+    {
+      "name": "primitive/premium/border-strong",
+      "web": "var(--primitive-premium-border-strong)",
+      "android": "primitivePremiumBorderStrong",
+      "ios": "Marquee.primitive.premium.border.strong"
+    },
+    {
+      "name": "primitive/premium/canvas",
+      "web": "var(--primitive-premium-canvas)",
+      "android": "primitivePremiumCanvas",
+      "ios": "Marquee.primitive.premium.canvas"
+    },
+    {
+      "name": "primitive/premium/ink",
+      "web": "var(--primitive-premium-ink)",
+      "android": "primitivePremiumInk",
+      "ios": "Marquee.primitive.premium.ink"
+    },
+    {
+      "name": "primitive/premium/mark",
+      "web": "var(--primitive-premium-mark)",
+      "android": "primitivePremiumMark",
+      "ios": "Marquee.primitive.premium.mark"
+    },
+    {
+      "name": "primitive/premium/secondary",
+      "web": "var(--primitive-premium-secondary)",
+      "android": "primitivePremiumSecondary",
+      "ios": "Marquee.primitive.premium.secondary"
+    },
+    {
+      "name": "primitive/premium/surface",
+      "web": "var(--primitive-premium-surface)",
+      "android": "primitivePremiumSurface",
+      "ios": "Marquee.primitive.premium.surface"
+    },
+    {
+      "name": "primitive/raised",
+      "web": "var(--primitive-raised)",
+      "android": "primitiveRaised",
+      "ios": "Marquee.primitive.raised"
+    },
+    {
+      "name": "primitive/scrim",
+      "web": "var(--primitive-scrim)",
+      "android": "primitiveScrim",
+      "ios": "Marquee.primitive.scrim"
+    },
+    {
+      "name": "primitive/secondary",
+      "web": "var(--primitive-secondary)",
+      "android": "primitiveSecondary",
+      "ios": "Marquee.primitive.secondary"
+    },
+    {
+      "name": "primitive/success",
+      "web": "var(--primitive-success)",
+      "android": "primitiveSuccess",
+      "ios": "Marquee.primitive.success"
+    },
+    {
+      "name": "primitive/success-surface",
+      "web": "var(--primitive-success-surface)",
+      "android": "primitiveSuccessSurface",
+      "ios": "Marquee.primitive.success.surface"
+    },
+    {
+      "name": "primitive/surface",
+      "web": "var(--primitive-surface)",
+      "android": "primitiveSurface",
+      "ios": "Marquee.primitive.surface"
+    },
+    {
+      "name": "primitive/warning",
+      "web": "var(--primitive-warning)",
+      "android": "primitiveWarning",
+      "ios": "Marquee.primitive.warning"
+    },
+    {
+      "name": "primitive/warning-surface",
+      "web": "var(--primitive-warning-surface)",
+      "android": "primitiveWarningSurface",
+      "ios": "Marquee.primitive.warning.surface"
+    },
+    {
+      "name": "radius/0",
+      "web": "var(--radius-0)",
+      "android": "radius0",
+      "ios": "Marquee.radius.0"
+    },
+    {
+      "name": "radius/12",
+      "web": "var(--radius-12)",
+      "android": "radius12",
+      "ios": "Marquee.radius.12"
+    },
+    {
+      "name": "radius/16",
+      "web": "var(--radius-16)",
+      "android": "radius16",
+      "ios": "Marquee.radius.16"
+    },
+    {
+      "name": "radius/24",
+      "web": "var(--radius-24)",
+      "android": "radius24",
+      "ios": "Marquee.radius.24"
+    },
+    {
+      "name": "radius/4",
+      "web": "var(--radius-4)",
+      "android": "radius4",
+      "ios": "Marquee.radius.4"
+    },
+    {
+      "name": "radius/8",
+      "web": "var(--radius-8)",
+      "android": "radius8",
+      "ios": "Marquee.radius.8"
+    },
+    {
+      "name": "radius/full",
+      "web": "var(--radius-full)",
+      "android": "radiusFull",
+      "ios": "Marquee.radius.full"
+    },
+    {
+      "name": "size/control-sm",
+      "web": "var(--button-height-sm)",
+      "android": "buttonHeightSm",
+      "ios": "Marquee.button.height.sm"
+    },
+    {
+      "name": "size/target",
+      "web": "var(--size-target)",
+      "android": "sizeTarget",
+      "ios": "Marquee.size.target"
+    },
+    {
+      "name": "space/0",
+      "web": "var(--space-0)",
+      "android": "space0",
+      "ios": "Marquee.space.0"
+    },
+    {
+      "name": "space/12",
+      "web": "var(--space-12)",
+      "android": "space12",
+      "ios": "Marquee.space.12"
+    },
+    {
+      "name": "space/128",
+      "web": "var(--space-128)",
+      "android": "space128",
+      "ios": "Marquee.space.128"
+    },
+    {
+      "name": "space/16",
+      "web": "var(--space-16)",
+      "android": "space16",
+      "ios": "Marquee.space.16"
+    },
+    {
+      "name": "space/2",
+      "web": "var(--space-2)",
+      "android": "space2",
+      "ios": "Marquee.space.2"
+    },
+    {
+      "name": "space/20",
+      "web": "var(--space-20)",
+      "android": "space20",
+      "ios": "Marquee.space.20"
+    },
+    {
+      "name": "space/24",
+      "web": "var(--space-24)",
+      "android": "space24",
+      "ios": "Marquee.space.24"
+    },
+    {
+      "name": "space/32",
+      "web": "var(--space-32)",
+      "android": "space32",
+      "ios": "Marquee.space.32"
+    },
+    {
+      "name": "space/4",
+      "web": "var(--space-4)",
+      "android": "space4",
+      "ios": "Marquee.space.4"
+    },
+    {
+      "name": "space/40",
+      "web": "var(--space-40)",
+      "android": "space40",
+      "ios": "Marquee.space.40"
+    },
+    {
+      "name": "space/48",
+      "web": "var(--space-48)",
+      "android": "space48",
+      "ios": "Marquee.space.48"
+    },
+    {
+      "name": "space/64",
+      "web": "var(--space-64)",
+      "android": "space64",
+      "ios": "Marquee.space.64"
+    },
+    {
+      "name": "space/8",
+      "web": "var(--space-8)",
+      "android": "space8",
+      "ios": "Marquee.space.8"
+    },
+    {
+      "name": "space/80",
+      "web": "var(--space-80)",
+      "android": "space80",
+      "ios": "Marquee.space.80"
+    },
+    {
+      "name": "space/96",
+      "web": "var(--space-96)",
+      "android": "space96",
+      "ios": "Marquee.space.96"
+    },
+    {
+      "name": "type/line/body",
+      "web": "var(--font-line-body)",
+      "android": "fontLineBody",
+      "ios": "Marquee.font.line.body"
+    },
+    {
+      "name": "type/line/body-small",
+      "web": "var(--font-line-body-small)",
+      "android": "fontLineBodySmall",
+      "ios": "Marquee.font.line.body.small"
+    },
+    {
+      "name": "type/line/caption",
+      "web": "var(--font-line-caption)",
+      "android": "fontLineCaption",
+      "ios": "Marquee.font.line.caption"
+    },
+    {
+      "name": "type/line/h1",
+      "web": "var(--font-line-h1)",
+      "android": "fontLineH1",
+      "ios": "Marquee.font.line.h1"
+    },
+    {
+      "name": "type/line/h2",
+      "web": "var(--font-line-h2)",
+      "android": "fontLineH2",
+      "ios": "Marquee.font.line.h2"
+    },
+    {
+      "name": "type/line/h3",
+      "web": "var(--font-line-h3)",
+      "android": "fontLineH3",
+      "ios": "Marquee.font.line.h3"
+    },
+    {
+      "name": "type/line/h4",
+      "web": "var(--font-line-h4)",
+      "android": "fontLineH4",
+      "ios": "Marquee.font.line.h4"
+    },
+    {
+      "name": "type/size/body",
+      "web": "var(--font-size-body)",
+      "android": "fontSizeBody",
+      "ios": "Marquee.font.size.body"
+    },
+    {
+      "name": "type/size/body-small",
+      "web": "var(--font-size-body-small)",
+      "android": "fontSizeBodySmall",
+      "ios": "Marquee.font.size.body.small"
+    },
+    {
+      "name": "type/size/caption",
+      "web": "var(--font-size-caption)",
+      "android": "fontSizeCaption",
+      "ios": "Marquee.font.size.caption"
+    },
+    {
+      "name": "type/size/h1",
+      "web": "var(--font-size-h1)",
+      "android": "fontSizeH1",
+      "ios": "Marquee.font.size.h1"
+    },
+    {
+      "name": "type/size/h2",
+      "web": "var(--font-size-h2)",
+      "android": "fontSizeH2",
+      "ios": "Marquee.font.size.h2"
+    },
+    {
+      "name": "type/size/h3",
+      "web": "var(--font-size-h3)",
+      "android": "fontSizeH3",
+      "ios": "Marquee.font.size.h3"
+    },
+    {
+      "name": "type/size/h4",
+      "web": "var(--font-size-h4)",
+      "android": "fontSizeH4",
+      "ios": "Marquee.font.size.h4"
+    },
+    {
+      "name": "type/tracking/caption",
+      "web": "var(--font-tracking-caption)",
+      "android": "fontTrackingCaption",
+      "ios": "Marquee.font.tracking.caption"
+    },
+    {
+      "name": "type/line/display",
+      "web": "var(--font-line-display)",
+      "android": "fontLineDisplay",
+      "ios": "Marquee.font.line.display"
+    },
+    {
+      "name": "type/size/display",
+      "web": "var(--font-size-display)",
+      "android": "fontSizeDisplay",
+      "ios": "Marquee.font.size.display"
+    },
+    {
+      "name": "type/tracking/display",
+      "web": "var(--font-tracking-display)",
+      "android": "fontTrackingDisplay",
+      "ios": "Marquee.font.tracking.display"
+    },
+    {
+      "name": "type/tracking/h1",
+      "web": "var(--font-tracking-h1)",
+      "android": "fontTrackingH1",
+      "ios": "Marquee.font.tracking.h1"
+    },
+    {
+      "name": "type/tracking/h2",
+      "web": "var(--font-tracking-h2)",
+      "android": "fontTrackingH2",
+      "ios": "Marquee.font.tracking.h2"
+    },
+    {
+      "name": "type/tracking/h3",
+      "web": "var(--font-tracking-h3)",
+      "android": "fontTrackingH3",
+      "ios": "Marquee.font.tracking.h3"
+    },
+    {
+      "name": "type/tracking/h4",
+      "web": "var(--font-tracking-h4)",
+      "android": "fontTrackingH4",
+      "ios": "Marquee.font.tracking.h4"
+    }
+  ]
+}

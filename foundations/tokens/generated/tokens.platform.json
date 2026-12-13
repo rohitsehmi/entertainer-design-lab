@@ -1,0 +1,1273 @@
+{
+  "$description": "Uncompiled platform names for the lab tokens. Android and iOS names match the Figma code syntax. Nothing here was compiled, and these are not The ENTERTAINER’s production tokens. Consumer, premium and partner colours are proposals. Space is the comfortable scale.",
+  "color": {
+    "light": [
+      {
+        "css": "--color-bg-canvas",
+        "value": "#FFFFFF",
+        "android": "colorBgCanvas",
+        "ios": "Marquee.color.bg.canvas"
+      },
+      {
+        "css": "--color-bg-surface",
+        "value": "#FFFFFF",
+        "android": "colorBgSurface",
+        "ios": "Marquee.color.bg.surface"
+      },
+      {
+        "css": "--color-bg-raised",
+        "value": "#FAFAFA",
+        "android": "colorBgRaised",
+        "ios": "Marquee.color.bg.raised"
+      },
+      {
+        "css": "--color-bg-inverse",
+        "value": "#282828",
+        "android": "colorBgInverse",
+        "ios": "Marquee.color.bg.inverse"
+      },
+      {
+        "css": "--color-bg-scrim",
+        "value": "rgb(40 40 40 / 0.64)",
+        "android": "colorBgScrim",
+        "ios": "Marquee.color.bg.scrim"
+      },
+      {
+        "css": "--color-text-primary",
+        "value": "#282828",
+        "android": "colorTextPrimary",
+        "ios": "Marquee.color.text.primary"
+      },
+      {
+        "css": "--color-text-secondary",
+        "value": "#737373",
+        "android": "colorTextSecondary",
+        "ios": "Marquee.color.text.secondary"
+      },
+      {
+        "css": "--color-text-inverse",
+        "value": "#FFFFFF",
+        "android": "colorTextInverse",
+        "ios": "Marquee.color.text.inverse"
+      },
+      {
+        "css": "--color-text-on-action",
+        "value": "#FFFFFF",
+        "android": "colorTextOnAction",
+        "ios": "Marquee.color.text.on.action"
+      },
+      {
+        "css": "--color-text-link",
+        "value": "#282828",
+        "android": "colorTextLink",
+        "ios": "Marquee.color.text.link"
+      },
+      {
+        "css": "--color-text-disabled",
+        "value": "#767676",
+        "android": "colorTextDisabled",
+        "ios": "Marquee.color.text.disabled"
+      },
+      {
+        "css": "--color-border-default",
+        "value": "#C7C7C7",
+        "android": "colorBorderDefault",
+        "ios": "Marquee.color.border.default"
+      },
+      {
+        "css": "--color-border-strong",
+        "value": "#8A8A8A",
+        "android": "colorBorderStrong",
+        "ios": "Marquee.color.border.strong"
+      },
+      {
+        "css": "--color-action-primary",
+        "value": "#0866FF",
+        "android": "colorActionPrimary",
+        "ios": "Marquee.color.action.primary"
+      },
+      {
+        "css": "--color-action-primary-hover",
+        "value": "#0056D6",
+        "android": "colorActionPrimaryHover",
+        "ios": "Marquee.color.action.primary.hover"
+      },
+      {
+        "css": "--color-action-primary-pressed",
+        "value": "#0047B5",
+        "android": "colorActionPrimaryPressed",
+        "ios": "Marquee.color.action.primary.pressed"
+      },
+      {
+        "css": "--color-focus-ring",
+        "value": "#0866FF",
+        "android": "colorFocusRing",
+        "ios": "Marquee.color.focus.ring"
+      },
+      {
+        "css": "--color-accent",
+        "value": "#FFA400",
+        "android": "colorAccent",
+        "ios": "Marquee.color.accent"
+      },
+      {
+        "css": "--color-status-success",
+        "value": "#0E6B3C",
+        "android": "colorStatusSuccess",
+        "ios": "Marquee.color.status.success"
+      },
+      {
+        "css": "--color-status-success-surface",
+        "value": "#E5F5EC",
+        "android": "colorStatusSuccessSurface",
+        "ios": "Marquee.color.status.success.surface"
+      },
+      {
+        "css": "--color-status-warning",
+        "value": "#7A4E09",
+        "android": "colorStatusWarning",
+        "ios": "Marquee.color.status.warning"
+      },
+      {
+        "css": "--color-status-warning-surface",
+        "value": "#FBF4E6",
+        "android": "colorStatusWarningSurface",
+        "ios": "Marquee.color.status.warning.surface"
+      },
+      {
+        "css": "--color-status-error",
+        "value": "#8E1D1D",
+        "android": "colorStatusError",
+        "ios": "Marquee.color.status.error"
+      },
+      {
+        "css": "--color-status-error-surface",
+        "value": "#FBECEC",
+        "android": "colorStatusErrorSurface",
+        "ios": "Marquee.color.status.error.surface"
+      },
+      {
+        "css": "--color-disabled-bg",
+        "value": "#FFFFFF",
+        "android": "colorDisabledBg",
+        "ios": "Marquee.color.disabled.bg"
+      },
+      {
+        "css": "--color-disabled-border",
+        "value": "#8A8A8A",
+        "android": "colorDisabledBorder",
+        "ios": "Marquee.color.disabled.border"
+      },
+      {
+        "css": "--color-elevation-1",
+        "value": "rgb(40 40 40 / 0.06)",
+        "android": "colorElevation1",
+        "ios": "Marquee.color.elevation.1"
+      },
+      {
+        "css": "--color-elevation-2",
+        "value": "rgb(40 40 40 / 0.08)",
+        "android": "colorElevation2",
+        "ios": "Marquee.color.elevation.2"
+      },
+      {
+        "css": "--color-elevation-3",
+        "value": "rgb(40 40 40 / 0.16)",
+        "android": "colorElevation3",
+        "ios": "Marquee.color.elevation.3"
+      }
+    ],
+    "dark": [
+      {
+        "css": "--color-bg-canvas",
+        "value": "#161616",
+        "android": "colorBgCanvas",
+        "ios": "Marquee.color.bg.canvas"
+      },
+      {
+        "css": "--color-bg-surface",
+        "value": "#1F1F1F",
+        "android": "colorBgSurface",
+        "ios": "Marquee.color.bg.surface"
+      },
+      {
+        "css": "--color-bg-raised",
+        "value": "#2A2A2A",
+        "android": "colorBgRaised",
+        "ios": "Marquee.color.bg.raised"
+      },
+      {
+        "css": "--color-bg-inverse",
+        "value": "#FFFFFF",
+        "android": "colorBgInverse",
+        "ios": "Marquee.color.bg.inverse"
+      },
+      {
+        "css": "--color-bg-scrim",
+        "value": "rgb(40 40 40 / 0.64)",
+        "android": "colorBgScrim",
+        "ios": "Marquee.color.bg.scrim"
+      },
+      {
+        "css": "--color-text-primary",
+        "value": "#FFFFFF",
+        "android": "colorTextPrimary",
+        "ios": "Marquee.color.text.primary"
+      },
+      {
+        "css": "--color-text-secondary",
+        "value": "#A3A3A3",
+        "android": "colorTextSecondary",
+        "ios": "Marquee.color.text.secondary"
+      },
+      {
+        "css": "--color-text-inverse",
+        "value": "#282828",
+        "android": "colorTextInverse",
+        "ios": "Marquee.color.text.inverse"
+      },
+      {
+        "css": "--color-text-on-action",
+        "value": "#FFFFFF",
+        "android": "colorTextOnAction",
+        "ios": "Marquee.color.text.on.action"
+      },
+      {
+        "css": "--color-text-link",
+        "value": "#FFFFFF",
+        "android": "colorTextLink",
+        "ios": "Marquee.color.text.link"
+      },
+      {
+        "css": "--color-text-disabled",
+        "value": "#9A9A9A",
+        "android": "colorTextDisabled",
+        "ios": "Marquee.color.text.disabled"
+      },
+      {
+        "css": "--color-border-default",
+        "value": "#2E2E2E",
+        "android": "colorBorderDefault",
+        "ios": "Marquee.color.border.default"
+      },
+      {
+        "css": "--color-border-strong",
+        "value": "#6E6E6E",
+        "android": "colorBorderStrong",
+        "ios": "Marquee.color.border.strong"
+      },
+      {
+        "css": "--color-action-primary",
+        "value": "#0866FF",
+        "android": "colorActionPrimary",
+        "ios": "Marquee.color.action.primary"
+      },
+      {
+        "css": "--color-action-primary-hover",
+        "value": "#0056D6",
+        "android": "colorActionPrimaryHover",
+        "ios": "Marquee.color.action.primary.hover"
+      },
+      {
+        "css": "--color-action-primary-pressed",
+        "value": "#0047B5",
+        "android": "colorActionPrimaryPressed",
+        "ios": "Marquee.color.action.primary.pressed"
+      },
+      {
+        "css": "--color-focus-ring",
+        "value": "#0866FF",
+        "android": "colorFocusRing",
+        "ios": "Marquee.color.focus.ring"
+      },
+      {
+        "css": "--color-accent",
+        "value": "#FFA400",
+        "android": "colorAccent",
+        "ios": "Marquee.color.accent"
+      },
+      {
+        "css": "--color-status-success",
+        "value": "#5DCAA0",
+        "android": "colorStatusSuccess",
+        "ios": "Marquee.color.status.success"
+      },
+      {
+        "css": "--color-status-success-surface",
+        "value": "#163028",
+        "android": "colorStatusSuccessSurface",
+        "ios": "Marquee.color.status.success.surface"
+      },
+      {
+        "css": "--color-status-warning",
+        "value": "#E7C48A",
+        "android": "colorStatusWarning",
+        "ios": "Marquee.color.status.warning"
+      },
+      {
+        "css": "--color-status-warning-surface",
+        "value": "#2A2418",
+        "android": "colorStatusWarningSurface",
+        "ios": "Marquee.color.status.warning.surface"
+      },
+      {
+        "css": "--color-status-error",
+        "value": "#F0B4AE",
+        "android": "colorStatusError",
+        "ios": "Marquee.color.status.error"
+      },
+      {
+        "css": "--color-status-error-surface",
+        "value": "#2C1C1C",
+        "android": "colorStatusErrorSurface",
+        "ios": "Marquee.color.status.error.surface"
+      },
+      {
+        "css": "--color-disabled-bg",
+        "value": "#161616",
+        "android": "colorDisabledBg",
+        "ios": "Marquee.color.disabled.bg"
+      },
+      {
+        "css": "--color-disabled-border",
+        "value": "#6E6E6E",
+        "android": "colorDisabledBorder",
+        "ios": "Marquee.color.disabled.border"
+      },
+      {
+        "css": "--color-elevation-1",
+        "value": "rgb(0 0 0 / 0.4)",
+        "android": "colorElevation1",
+        "ios": "Marquee.color.elevation.1"
+      },
+      {
+        "css": "--color-elevation-2",
+        "value": "rgb(0 0 0 / 0.36)",
+        "android": "colorElevation2",
+        "ios": "Marquee.color.elevation.2"
+      },
+      {
+        "css": "--color-elevation-3",
+        "value": "rgb(0 0 0 / 0.48)",
+        "android": "colorElevation3",
+        "ios": "Marquee.color.elevation.3"
+      }
+    ],
+    "consumer": [
+      {
+        "css": "--color-bg-canvas",
+        "value": "#F6F4F1",
+        "android": "colorBgCanvas",
+        "ios": "Marquee.color.bg.canvas"
+      },
+      {
+        "css": "--color-bg-surface",
+        "value": "#FFFDF9",
+        "android": "colorBgSurface",
+        "ios": "Marquee.color.bg.surface"
+      },
+      {
+        "css": "--color-bg-raised",
+        "value": "#FFFDF9",
+        "android": "colorBgRaised",
+        "ios": "Marquee.color.bg.raised"
+      },
+      {
+        "css": "--color-text-primary",
+        "value": "#1C1916",
+        "android": "colorTextPrimary",
+        "ios": "Marquee.color.text.primary"
+      },
+      {
+        "css": "--color-text-secondary",
+        "value": "#5C564E",
+        "android": "colorTextSecondary",
+        "ios": "Marquee.color.text.secondary"
+      },
+      {
+        "css": "--color-text-on-action",
+        "value": "#FFFFFF",
+        "android": "colorTextOnAction",
+        "ios": "Marquee.color.text.on.action"
+      },
+      {
+        "css": "--color-text-link",
+        "value": "#1F3A34",
+        "android": "colorTextLink",
+        "ios": "Marquee.color.text.link"
+      },
+      {
+        "css": "--color-border-default",
+        "value": "#E4DFD8",
+        "android": "colorBorderDefault",
+        "ios": "Marquee.color.border.default"
+      },
+      {
+        "css": "--color-border-strong",
+        "value": "#6F675F",
+        "android": "colorBorderStrong",
+        "ios": "Marquee.color.border.strong"
+      },
+      {
+        "css": "--color-action-primary",
+        "value": "#1F3A34",
+        "android": "colorActionPrimary",
+        "ios": "Marquee.color.action.primary"
+      },
+      {
+        "css": "--color-action-primary-hover",
+        "value": "#163029",
+        "android": "colorActionPrimaryHover",
+        "ios": "Marquee.color.action.primary.hover"
+      },
+      {
+        "css": "--color-action-primary-pressed",
+        "value": "#163029",
+        "android": "colorActionPrimaryPressed",
+        "ios": "Marquee.color.action.primary.pressed"
+      },
+      {
+        "css": "--color-focus-ring",
+        "value": "#1F3A34",
+        "android": "colorFocusRing",
+        "ios": "Marquee.color.focus.ring"
+      },
+      {
+        "css": "--color-accent",
+        "value": "#C4A574",
+        "android": "colorAccent",
+        "ios": "Marquee.color.accent"
+      },
+      {
+        "css": "--color-bg-inverse",
+        "value": "#282828",
+        "android": "colorBgInverse",
+        "ios": "Marquee.color.bg.inverse"
+      },
+      {
+        "css": "--color-bg-scrim",
+        "value": "rgb(40 40 40 / 0.64)",
+        "android": "colorBgScrim",
+        "ios": "Marquee.color.bg.scrim"
+      },
+      {
+        "css": "--color-text-inverse",
+        "value": "#FFFFFF",
+        "android": "colorTextInverse",
+        "ios": "Marquee.color.text.inverse"
+      },
+      {
+        "css": "--color-text-disabled",
+        "value": "#767676",
+        "android": "colorTextDisabled",
+        "ios": "Marquee.color.text.disabled"
+      },
+      {
+        "css": "--color-status-success",
+        "value": "#0E6B3C",
+        "android": "colorStatusSuccess",
+        "ios": "Marquee.color.status.success"
+      },
+      {
+        "css": "--color-status-success-surface",
+        "value": "#E5F5EC",
+        "android": "colorStatusSuccessSurface",
+        "ios": "Marquee.color.status.success.surface"
+      },
+      {
+        "css": "--color-status-warning",
+        "value": "#7A4E09",
+        "android": "colorStatusWarning",
+        "ios": "Marquee.color.status.warning"
+      },
+      {
+        "css": "--color-status-warning-surface",
+        "value": "#FBF4E6",
+        "android": "colorStatusWarningSurface",
+        "ios": "Marquee.color.status.warning.surface"
+      },
+      {
+        "css": "--color-status-error",
+        "value": "#8E1D1D",
+        "android": "colorStatusError",
+        "ios": "Marquee.color.status.error"
+      },
+      {
+        "css": "--color-status-error-surface",
+        "value": "#FBECEC",
+        "android": "colorStatusErrorSurface",
+        "ios": "Marquee.color.status.error.surface"
+      },
+      {
+        "css": "--color-disabled-bg",
+        "value": "#FFFFFF",
+        "android": "colorDisabledBg",
+        "ios": "Marquee.color.disabled.bg"
+      },
+      {
+        "css": "--color-disabled-border",
+        "value": "#8A8A8A",
+        "android": "colorDisabledBorder",
+        "ios": "Marquee.color.disabled.border"
+      },
+      {
+        "css": "--color-elevation-1",
+        "value": "rgb(40 40 40 / 0.06)",
+        "android": "colorElevation1",
+        "ios": "Marquee.color.elevation.1"
+      },
+      {
+        "css": "--color-elevation-2",
+        "value": "rgb(40 40 40 / 0.08)",
+        "android": "colorElevation2",
+        "ios": "Marquee.color.elevation.2"
+      },
+      {
+        "css": "--color-elevation-3",
+        "value": "rgb(40 40 40 / 0.16)",
+        "android": "colorElevation3",
+        "ios": "Marquee.color.elevation.3"
+      }
+    ],
+    "premium": [
+      {
+        "css": "--color-bg-canvas",
+        "value": "#F3F1EC",
+        "android": "colorBgCanvas",
+        "ios": "Marquee.color.bg.canvas"
+      },
+      {
+        "css": "--color-bg-surface",
+        "value": "#FBFAF7",
+        "android": "colorBgSurface",
+        "ios": "Marquee.color.bg.surface"
+      },
+      {
+        "css": "--color-bg-raised",
+        "value": "#FBFAF7",
+        "android": "colorBgRaised",
+        "ios": "Marquee.color.bg.raised"
+      },
+      {
+        "css": "--color-text-primary",
+        "value": "#1A1A1A",
+        "android": "colorTextPrimary",
+        "ios": "Marquee.color.text.primary"
+      },
+      {
+        "css": "--color-text-secondary",
+        "value": "#5C564E",
+        "android": "colorTextSecondary",
+        "ios": "Marquee.color.text.secondary"
+      },
+      {
+        "css": "--color-text-on-action",
+        "value": "#FFFFFF",
+        "android": "colorTextOnAction",
+        "ios": "Marquee.color.text.on.action"
+      },
+      {
+        "css": "--color-text-link",
+        "value": "#7A5B32",
+        "android": "colorTextLink",
+        "ios": "Marquee.color.text.link"
+      },
+      {
+        "css": "--color-border-default",
+        "value": "#E6E1D8",
+        "android": "colorBorderDefault",
+        "ios": "Marquee.color.border.default"
+      },
+      {
+        "css": "--color-border-strong",
+        "value": "#6E675F",
+        "android": "colorBorderStrong",
+        "ios": "Marquee.color.border.strong"
+      },
+      {
+        "css": "--color-action-primary",
+        "value": "#1A1A1A",
+        "android": "colorActionPrimary",
+        "ios": "Marquee.color.action.primary"
+      },
+      {
+        "css": "--color-action-primary-hover",
+        "value": "#282828",
+        "android": "colorActionPrimaryHover",
+        "ios": "Marquee.color.action.primary.hover"
+      },
+      {
+        "css": "--color-action-primary-pressed",
+        "value": "#282828",
+        "android": "colorActionPrimaryPressed",
+        "ios": "Marquee.color.action.primary.pressed"
+      },
+      {
+        "css": "--color-focus-ring",
+        "value": "#1A1A1A",
+        "android": "colorFocusRing",
+        "ios": "Marquee.color.focus.ring"
+      },
+      {
+        "css": "--color-accent",
+        "value": "#7A5B32",
+        "android": "colorAccent",
+        "ios": "Marquee.color.accent"
+      },
+      {
+        "css": "--color-bg-inverse",
+        "value": "#282828",
+        "android": "colorBgInverse",
+        "ios": "Marquee.color.bg.inverse"
+      },
+      {
+        "css": "--color-bg-scrim",
+        "value": "rgb(40 40 40 / 0.64)",
+        "android": "colorBgScrim",
+        "ios": "Marquee.color.bg.scrim"
+      },
+      {
+        "css": "--color-text-inverse",
+        "value": "#FFFFFF",
+        "android": "colorTextInverse",
+        "ios": "Marquee.color.text.inverse"
+      },
+      {
+        "css": "--color-text-disabled",
+        "value": "#767676",
+        "android": "colorTextDisabled",
+        "ios": "Marquee.color.text.disabled"
+      },
+      {
+        "css": "--color-status-success",
+        "value": "#0E6B3C",
+        "android": "colorStatusSuccess",
+        "ios": "Marquee.color.status.success"
+      },
+      {
+        "css": "--color-status-success-surface",
+        "value": "#E5F5EC",
+        "android": "colorStatusSuccessSurface",
+        "ios": "Marquee.color.status.success.surface"
+      },
+      {
+        "css": "--color-status-warning",
+        "value": "#7A4E09",
+        "android": "colorStatusWarning",
+        "ios": "Marquee.color.status.warning"
+      },
+      {
+        "css": "--color-status-warning-surface",
+        "value": "#FBF4E6",
+        "android": "colorStatusWarningSurface",
+        "ios": "Marquee.color.status.warning.surface"
+      },
+      {
+        "css": "--color-status-error",
+        "value": "#8E1D1D",
+        "android": "colorStatusError",
+        "ios": "Marquee.color.status.error"
+      },
+      {
+        "css": "--color-status-error-surface",
+        "value": "#FBECEC",
+        "android": "colorStatusErrorSurface",
+        "ios": "Marquee.color.status.error.surface"
+      },
+      {
+        "css": "--color-disabled-bg",
+        "value": "#FFFFFF",
+        "android": "colorDisabledBg",
+        "ios": "Marquee.color.disabled.bg"
+      },
+      {
+        "css": "--color-disabled-border",
+        "value": "#8A8A8A",
+        "android": "colorDisabledBorder",
+        "ios": "Marquee.color.disabled.border"
+      },
+      {
+        "css": "--color-elevation-1",
+        "value": "rgb(40 40 40 / 0.06)",
+        "android": "colorElevation1",
+        "ios": "Marquee.color.elevation.1"
+      },
+      {
+        "css": "--color-elevation-2",
+        "value": "rgb(40 40 40 / 0.08)",
+        "android": "colorElevation2",
+        "ios": "Marquee.color.elevation.2"
+      },
+      {
+        "css": "--color-elevation-3",
+        "value": "rgb(40 40 40 / 0.16)",
+        "android": "colorElevation3",
+        "ios": "Marquee.color.elevation.3"
+      }
+    ],
+    "partner": [
+      {
+        "css": "--color-bg-canvas",
+        "value": "#F4F6F8",
+        "android": "colorBgCanvas",
+        "ios": "Marquee.color.bg.canvas"
+      },
+      {
+        "css": "--color-bg-surface",
+        "value": "#FFFFFF",
+        "android": "colorBgSurface",
+        "ios": "Marquee.color.bg.surface"
+      },
+      {
+        "css": "--color-bg-raised",
+        "value": "#FFFFFF",
+        "android": "colorBgRaised",
+        "ios": "Marquee.color.bg.raised"
+      },
+      {
+        "css": "--color-text-primary",
+        "value": "#14202E",
+        "android": "colorTextPrimary",
+        "ios": "Marquee.color.text.primary"
+      },
+      {
+        "css": "--color-text-secondary",
+        "value": "#4A5968",
+        "android": "colorTextSecondary",
+        "ios": "Marquee.color.text.secondary"
+      },
+      {
+        "css": "--color-text-on-action",
+        "value": "#FFFFFF",
+        "android": "colorTextOnAction",
+        "ios": "Marquee.color.text.on.action"
+      },
+      {
+        "css": "--color-text-link",
+        "value": "#1E3A5F",
+        "android": "colorTextLink",
+        "ios": "Marquee.color.text.link"
+      },
+      {
+        "css": "--color-border-default",
+        "value": "#D5DDE6",
+        "android": "colorBorderDefault",
+        "ios": "Marquee.color.border.default"
+      },
+      {
+        "css": "--color-border-strong",
+        "value": "#5C6B7C",
+        "android": "colorBorderStrong",
+        "ios": "Marquee.color.border.strong"
+      },
+      {
+        "css": "--color-action-primary",
+        "value": "#1E3A5F",
+        "android": "colorActionPrimary",
+        "ios": "Marquee.color.action.primary"
+      },
+      {
+        "css": "--color-action-primary-hover",
+        "value": "#162C49",
+        "android": "colorActionPrimaryHover",
+        "ios": "Marquee.color.action.primary.hover"
+      },
+      {
+        "css": "--color-action-primary-pressed",
+        "value": "#162C49",
+        "android": "colorActionPrimaryPressed",
+        "ios": "Marquee.color.action.primary.pressed"
+      },
+      {
+        "css": "--color-focus-ring",
+        "value": "#1E3A5F",
+        "android": "colorFocusRing",
+        "ios": "Marquee.color.focus.ring"
+      },
+      {
+        "css": "--color-accent",
+        "value": "#1E3A5F",
+        "android": "colorAccent",
+        "ios": "Marquee.color.accent"
+      },
+      {
+        "css": "--color-bg-inverse",
+        "value": "#282828",
+        "android": "colorBgInverse",
+        "ios": "Marquee.color.bg.inverse"
+      },
+      {
+        "css": "--color-bg-scrim",
+        "value": "rgb(40 40 40 / 0.64)",
+        "android": "colorBgScrim",
+        "ios": "Marquee.color.bg.scrim"
+      },
+      {
+        "css": "--color-text-inverse",
+        "value": "#FFFFFF",
+        "android": "colorTextInverse",
+        "ios": "Marquee.color.text.inverse"
+      },
+      {
+        "css": "--color-text-disabled",
+        "value": "#767676",
+        "android": "colorTextDisabled",
+        "ios": "Marquee.color.text.disabled"
+      },
+      {
+        "css": "--color-status-success",
+        "value": "#0E6B3C",
+        "android": "colorStatusSuccess",
+        "ios": "Marquee.color.status.success"
+      },
+      {
+        "css": "--color-status-success-surface",
+        "value": "#E5F5EC",
+        "android": "colorStatusSuccessSurface",
+        "ios": "Marquee.color.status.success.surface"
+      },
+      {
+        "css": "--color-status-warning",
+        "value": "#7A4E09",
+        "android": "colorStatusWarning",
+        "ios": "Marquee.color.status.warning"
+      },
+      {
+        "css": "--color-status-warning-surface",
+        "value": "#FBF4E6",
+        "android": "colorStatusWarningSurface",
+        "ios": "Marquee.color.status.warning.surface"
+      },
+      {
+        "css": "--color-status-error",
+        "value": "#8E1D1D",
+        "android": "colorStatusError",
+        "ios": "Marquee.color.status.error"
+      },
+      {
+        "css": "--color-status-error-surface",
+        "value": "#FBECEC",
+        "android": "colorStatusErrorSurface",
+        "ios": "Marquee.color.status.error.surface"
+      },
+      {
+        "css": "--color-disabled-bg",
+        "value": "#FFFFFF",
+        "android": "colorDisabledBg",
+        "ios": "Marquee.color.disabled.bg"
+      },
+      {
+        "css": "--color-disabled-border",
+        "value": "#8A8A8A",
+        "android": "colorDisabledBorder",
+        "ios": "Marquee.color.disabled.border"
+      },
+      {
+        "css": "--color-elevation-1",
+        "value": "rgb(40 40 40 / 0.06)",
+        "android": "colorElevation1",
+        "ios": "Marquee.color.elevation.1"
+      },
+      {
+        "css": "--color-elevation-2",
+        "value": "rgb(40 40 40 / 0.08)",
+        "android": "colorElevation2",
+        "ios": "Marquee.color.elevation.2"
+      },
+      {
+        "css": "--color-elevation-3",
+        "value": "rgb(40 40 40 / 0.16)",
+        "android": "colorElevation3",
+        "ios": "Marquee.color.elevation.3"
+      }
+    ]
+  },
+  "space": [
+    {
+      "css": "--space-0",
+      "value": "0px",
+      "android": "space0",
+      "ios": "Marquee.space.0"
+    },
+    {
+      "css": "--space-2",
+      "value": "2px",
+      "android": "space2",
+      "ios": "Marquee.space.2"
+    },
+    {
+      "css": "--space-4",
+      "value": "4px",
+      "android": "space4",
+      "ios": "Marquee.space.4"
+    },
+    {
+      "css": "--space-8",
+      "value": "8px",
+      "android": "space8",
+      "ios": "Marquee.space.8"
+    },
+    {
+      "css": "--space-12",
+      "value": "12px",
+      "android": "space12",
+      "ios": "Marquee.space.12"
+    },
+    {
+      "css": "--space-16",
+      "value": "16px",
+      "android": "space16",
+      "ios": "Marquee.space.16"
+    },
+    {
+      "css": "--space-20",
+      "value": "20px",
+      "android": "space20",
+      "ios": "Marquee.space.20"
+    },
+    {
+      "css": "--space-24",
+      "value": "24px",
+      "android": "space24",
+      "ios": "Marquee.space.24"
+    },
+    {
+      "css": "--space-32",
+      "value": "32px",
+      "android": "space32",
+      "ios": "Marquee.space.32"
+    },
+    {
+      "css": "--space-40",
+      "value": "40px",
+      "android": "space40",
+      "ios": "Marquee.space.40"
+    },
+    {
+      "css": "--space-48",
+      "value": "48px",
+      "android": "space48",
+      "ios": "Marquee.space.48"
+    },
+    {
+      "css": "--space-64",
+      "value": "64px",
+      "android": "space64",
+      "ios": "Marquee.space.64"
+    },
+    {
+      "css": "--space-80",
+      "value": "80px",
+      "android": "space80",
+      "ios": "Marquee.space.80"
+    },
+    {
+      "css": "--space-96",
+      "value": "96px",
+      "android": "space96",
+      "ios": "Marquee.space.96"
+    },
+    {
+      "css": "--space-128",
+      "value": "128px",
+      "android": "space128",
+      "ios": "Marquee.space.128"
+    }
+  ],
+  "radius": [
+    {
+      "css": "--radius-0",
+      "value": "0px",
+      "android": "radius0",
+      "ios": "Marquee.radius.0"
+    },
+    {
+      "css": "--radius-4",
+      "value": "4px",
+      "android": "radius4",
+      "ios": "Marquee.radius.4"
+    },
+    {
+      "css": "--radius-8",
+      "value": "8px",
+      "android": "radius8",
+      "ios": "Marquee.radius.8"
+    },
+    {
+      "css": "--radius-12",
+      "value": "12px",
+      "android": "radius12",
+      "ios": "Marquee.radius.12"
+    },
+    {
+      "css": "--radius-16",
+      "value": "16px",
+      "android": "radius16",
+      "ios": "Marquee.radius.16"
+    },
+    {
+      "css": "--radius-24",
+      "value": "24px",
+      "android": "radius24",
+      "ios": "Marquee.radius.24"
+    },
+    {
+      "css": "--radius-full",
+      "value": "9999px",
+      "android": "radiusFull",
+      "ios": "Marquee.radius.full"
+    }
+  ],
+  "border": [
+    {
+      "css": "--border-width-1",
+      "value": "1px",
+      "android": "borderWidth1",
+      "ios": "Marquee.border.width.1"
+    },
+    {
+      "css": "--border-width-2",
+      "value": "2px",
+      "android": "borderWidth2",
+      "ios": "Marquee.border.width.2"
+    }
+  ],
+  "size": [
+    {
+      "css": "--size-icon-16",
+      "value": "16px",
+      "android": "sizeIcon16",
+      "ios": "Marquee.size.icon.16"
+    },
+    {
+      "css": "--size-icon-20",
+      "value": "20px",
+      "android": "sizeIcon20",
+      "ios": "Marquee.size.icon.20"
+    },
+    {
+      "css": "--size-icon-24",
+      "value": "24px",
+      "android": "sizeIcon24",
+      "ios": "Marquee.size.icon.24"
+    },
+    {
+      "css": "--size-control-sm",
+      "value": "32px",
+      "android": "sizeControlSm",
+      "ios": "Marquee.size.control.sm"
+    },
+    {
+      "css": "--size-target",
+      "value": "44px",
+      "android": "sizeTarget",
+      "ios": "Marquee.size.target"
+    },
+    {
+      "css": "--size-56",
+      "value": "56px",
+      "android": "size56",
+      "ios": "Marquee.size.56"
+    }
+  ],
+  "type": [
+    {
+      "css": "--font-size-display",
+      "value": "52px",
+      "android": "fontSizeDisplay",
+      "ios": "Marquee.font.size.display"
+    },
+    {
+      "css": "--font-line-display",
+      "value": "64px",
+      "android": "fontLineDisplay",
+      "ios": "Marquee.font.line.display"
+    },
+    {
+      "css": "--font-tracking-display",
+      "value": "0em",
+      "android": "fontTrackingDisplay",
+      "ios": "Marquee.font.tracking.display"
+    },
+    {
+      "css": "--font-weight-display",
+      "value": "700",
+      "android": "fontWeightDisplay",
+      "ios": "Marquee.font.weight.display"
+    },
+    {
+      "css": "--font-size-h1",
+      "value": "44px",
+      "android": "fontSizeH1",
+      "ios": "Marquee.font.size.h1"
+    },
+    {
+      "css": "--font-line-h1",
+      "value": "52px",
+      "android": "fontLineH1",
+      "ios": "Marquee.font.line.h1"
+    },
+    {
+      "css": "--font-tracking-h1",
+      "value": "-0.5px",
+      "android": "fontTrackingH1",
+      "ios": "Marquee.font.tracking.h1"
+    },
+    {
+      "css": "--font-weight-h1",
+      "value": "700",
+      "android": "fontWeightH1",
+      "ios": "Marquee.font.weight.h1"
+    },
+    {
+      "css": "--font-size-h2",
+      "value": "28px",
+      "android": "fontSizeH2",
+      "ios": "Marquee.font.size.h2"
+    },
+    {
+      "css": "--font-line-h2",
+      "value": "34px",
+      "android": "fontLineH2",
+      "ios": "Marquee.font.line.h2"
+    },
+    {
+      "css": "--font-tracking-h2",
+      "value": "0em",
+      "android": "fontTrackingH2",
+      "ios": "Marquee.font.tracking.h2"
+    },
+    {
+      "css": "--font-weight-h2",
+      "value": "700",
+      "android": "fontWeightH2",
+      "ios": "Marquee.font.weight.h2"
+    },
+    {
+      "css": "--font-size-h3",
+      "value": "20px",
+      "android": "fontSizeH3",
+      "ios": "Marquee.font.size.h3"
+    },
+    {
+      "css": "--font-line-h3",
+      "value": "26px",
+      "android": "fontLineH3",
+      "ios": "Marquee.font.line.h3"
+    },
+    {
+      "css": "--font-tracking-h3",
+      "value": "0em",
+      "android": "fontTrackingH3",
+      "ios": "Marquee.font.tracking.h3"
+    },
+    {
+      "css": "--font-weight-h3",
+      "value": "700",
+      "android": "fontWeightH3",
+      "ios": "Marquee.font.weight.h3"
+    },
+    {
+      "css": "--font-size-h4",
+      "value": "16px",
+      "android": "fontSizeH4",
+      "ios": "Marquee.font.size.h4"
+    },
+    {
+      "css": "--font-line-h4",
+      "value": "20px",
+      "android": "fontLineH4",
+      "ios": "Marquee.font.line.h4"
+    },
+    {
+      "css": "--font-tracking-h4",
+      "value": "0em",
+      "android": "fontTrackingH4",
+      "ios": "Marquee.font.tracking.h4"
+    },
+    {
+      "css": "--font-weight-h4",
+      "value": "600",
+      "android": "fontWeightH4",
+      "ios": "Marquee.font.weight.h4"
+    },
+    {
+      "css": "--font-size-body-large",
+      "value": "18px",
+      "android": "fontSizeBodyLarge",
+      "ios": "Marquee.font.size.body.large"
+    },
+    {
+      "css": "--font-line-body-large",
+      "value": "28px",
+      "android": "fontLineBodyLarge",
+      "ios": "Marquee.font.line.body.large"
+    },
+    {
+      "css": "--font-weight-body-large",
+      "value": "400",
+      "android": "fontWeightBodyLarge",
+      "ios": "Marquee.font.weight.body.large"
+    },
+    {
+      "css": "--font-size-body",
+      "value": "16px",
+      "android": "fontSizeBody",
+      "ios": "Marquee.font.size.body"
+    },
+    {
+      "css": "--font-line-body",
+      "value": "20px",
+      "android": "fontLineBody",
+      "ios": "Marquee.font.line.body"
+    },
+    {
+      "css": "--font-weight-body",
+      "value": "400",
+      "android": "fontWeightBody",
+      "ios": "Marquee.font.weight.body"
+    },
+    {
+      "css": "--font-size-body-small",
+      "value": "15px",
+      "android": "fontSizeBodySmall",
+      "ios": "Marquee.font.size.body.small"
+    },
+    {
+      "css": "--font-line-body-small",
+      "value": "20px",
+      "android": "fontLineBodySmall",
+      "ios": "Marquee.font.line.body.small"
+    },
+    {
+      "css": "--font-weight-body-small",
+      "value": "400",
+      "android": "fontWeightBodySmall",
+      "ios": "Marquee.font.weight.body.small"
+    },
+    {
+      "css": "--font-size-caption",
+      "value": "12px",
+      "android": "fontSizeCaption",
+      "ios": "Marquee.font.size.caption"
+    },
+    {
+      "css": "--font-line-caption",
+      "value": "18px",
+      "android": "fontLineCaption",
+      "ios": "Marquee.font.line.caption"
+    },
+    {
+      "css": "--font-tracking-caption",
+      "value": "0em",
+      "android": "fontTrackingCaption",
+      "ios": "Marquee.font.tracking.caption"
+    },
+    {
+      "css": "--font-weight-caption",
+      "value": "400",
+      "android": "fontWeightCaption",
+      "ios": "Marquee.font.weight.caption"
+    }
+  ]
+}

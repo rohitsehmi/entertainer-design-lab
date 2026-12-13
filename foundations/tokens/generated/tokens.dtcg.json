@@ -1,0 +1,4301 @@
+{
+  "$description": "Proposed tokens for an independent ENTERTAINER design lab. These are not production design-system values.",
+  "color": {
+    "primitive": {
+      "canvas": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Page background on the public homepage, measured 10 December 2026.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-canvas",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "The page and the cards sit on white.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-surface",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#282828",
+        "$description": "Heading, body and navigation text on the public homepage.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-ink",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "secondary": {
+        "$type": "color",
+        "$value": "#737373",
+        "$description": "Seen on the country label. It passes as text on white.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-secondary",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "border": {
+        "$type": "color",
+        "$value": "#C7C7C7",
+        "$description": "1px border on the homepage outline control. It sits below the 3:1 non-text threshold against white.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-border",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "accent": {
+        "$type": "color",
+        "$value": "#FFA400",
+        "$description": "The smiley in the public wordmark. It fails as small text on white, so it stays a mark colour.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-accent",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "action": {
+        "$type": "color",
+        "$value": "#0866FF",
+        "$description": "Buy Now fill on the public homepage, with a white label.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-action",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "raised": {
+        "$type": "color",
+        "$value": "#FAFAFA",
+        "$description": "Footer background on the public homepage.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-raised",
+            "origin": "observed",
+            "status": "observed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "action-hover": {
+        "$type": "color",
+        "$value": "#0056D6",
+        "$description": "Darker blue for hover. Not measured on the homepage. White text still passes.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-action-hover",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "action-pressed": {
+        "$type": "color",
+        "$value": "#0047B5",
+        "$description": "Darker blue for pressed. Not measured. White text still passes.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-action-pressed",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "border-strong": {
+        "$type": "color",
+        "$value": "#8A8A8A",
+        "$description": "Derived control border that meets 3:1. The homepage outline uses the quieter #C7C7C7.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-border-strong",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "disabled-text": {
+        "$type": "color",
+        "$value": "#767676",
+        "$description": "Disabled text that still meets 4.5:1 on white. Not measured on the homepage.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-disabled-text",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "success": {
+        "$type": "color",
+        "$value": "#0E6B3C",
+        "$description": "Success text on light surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-success",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "success-surface": {
+        "$type": "color",
+        "$value": "#E5F5EC",
+        "$description": "Success inset surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-success-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "warning": {
+        "$type": "color",
+        "$value": "#7A4E09",
+        "$description": "Warning text on light surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-warning",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "warning-surface": {
+        "$type": "color",
+        "$value": "#FBF4E6",
+        "$description": "Warning inset surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-warning-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "error": {
+        "$type": "color",
+        "$value": "#8E1D1D",
+        "$description": "Error text on light surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-error",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "error-surface": {
+        "$type": "color",
+        "$value": "#FBECEC",
+        "$description": "Error inset surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-error-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "scrim": {
+        "$type": "color",
+        "$value": "rgb(40 40 40 / 0.64)",
+        "$description": "Modal scrim, from the observed ink. Not used as text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-scrim",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-canvas": {
+        "$type": "color",
+        "$value": "#161616",
+        "$description": "Dark theme canvas. The homepage has no dark theme, so this is derived from the observed ink.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-canvas",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-surface": {
+        "$type": "color",
+        "$value": "#1F1F1F",
+        "$description": "Dark theme surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-raised": {
+        "$type": "color",
+        "$value": "#2A2A2A",
+        "$description": "Dark theme raised surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-raised",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-secondary": {
+        "$type": "color",
+        "$value": "#A3A3A3",
+        "$description": "Dark theme secondary text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-secondary",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-border": {
+        "$type": "color",
+        "$value": "#2E2E2E",
+        "$description": "Dark theme hairline. Below 3:1, matching the light hairline's role.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-border",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-border-strong": {
+        "$type": "color",
+        "$value": "#6E6E6E",
+        "$description": "Dark theme control border. Meets 3:1 against the dark canvas.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-border-strong",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-disabled": {
+        "$type": "color",
+        "$value": "#9A9A9A",
+        "$description": "Dark theme disabled text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-disabled",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-action-hover": {
+        "$type": "color",
+        "$value": "#0056D6",
+        "$description": "Same hover blue as the light theme. White text still passes.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-action-hover",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-action-pressed": {
+        "$type": "color",
+        "$value": "#0047B5",
+        "$description": "Same pressed blue as the light theme. White text still passes.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-action-pressed",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-success": {
+        "$type": "color",
+        "$value": "#5DCAA0",
+        "$description": "Success text on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-success",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-success-surface": {
+        "$type": "color",
+        "$value": "#163028",
+        "$description": "Success inset on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-success-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-warning": {
+        "$type": "color",
+        "$value": "#E7C48A",
+        "$description": "Warning text on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-warning",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-warning-surface": {
+        "$type": "color",
+        "$value": "#2A2418",
+        "$description": "Warning inset on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-warning-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-error": {
+        "$type": "color",
+        "$value": "#F0B4AE",
+        "$description": "Error text on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-error",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "dark-error-surface": {
+        "$type": "color",
+        "$value": "#2C1C1C",
+        "$description": "Error inset on dark surfaces.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-dark-error-surface",
+            "origin": "derived",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-canvas": {
+        "$type": "color",
+        "$value": "#F6F4F1",
+        "$description": "Proposed consumer canvas. Not an observed brand colour.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-canvas",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-surface": {
+        "$type": "color",
+        "$value": "#FFFDF9",
+        "$description": "Proposed consumer surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-surface",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-ink": {
+        "$type": "color",
+        "$value": "#1C1916",
+        "$description": "Proposed consumer ink.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-ink",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-secondary": {
+        "$type": "color",
+        "$value": "#5C564E",
+        "$description": "Proposed consumer secondary text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-secondary",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-action": {
+        "$type": "color",
+        "$value": "#1F3A34",
+        "$description": "Proposed consumer action.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-action",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-action-hover": {
+        "$type": "color",
+        "$value": "#163029",
+        "$description": "Proposed consumer action hover.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-action-hover",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-border": {
+        "$type": "color",
+        "$value": "#E4DFD8",
+        "$description": "Proposed consumer hairline.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-border",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-border-strong": {
+        "$type": "color",
+        "$value": "#6F675F",
+        "$description": "Proposed consumer control border.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-border-strong",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "consumer-mark": {
+        "$type": "color",
+        "$value": "#C4A574",
+        "$description": "Proposed consumer decorative mark. Not for small text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-consumer-mark",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-canvas": {
+        "$type": "color",
+        "$value": "#F3F1EC",
+        "$description": "Proposed premium canvas. Not an observed brand colour.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-canvas",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-surface": {
+        "$type": "color",
+        "$value": "#FBFAF7",
+        "$description": "Proposed premium surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-surface",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-ink": {
+        "$type": "color",
+        "$value": "#1A1A1A",
+        "$description": "Proposed premium ink.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-ink",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-secondary": {
+        "$type": "color",
+        "$value": "#5C564E",
+        "$description": "Proposed premium secondary text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-secondary",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-border": {
+        "$type": "color",
+        "$value": "#E6E1D8",
+        "$description": "Proposed premium hairline.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-border",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-border-strong": {
+        "$type": "color",
+        "$value": "#6E675F",
+        "$description": "Proposed premium control border.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-border-strong",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-accent": {
+        "$type": "color",
+        "$value": "#7A5B32",
+        "$description": "Proposed premium accent that passes as text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-accent",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "premium-mark": {
+        "$type": "color",
+        "$value": "#C4A574",
+        "$description": "Proposed premium decorative mark. Not for small text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-premium-mark",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-canvas": {
+        "$type": "color",
+        "$value": "#F4F6F8",
+        "$description": "Proposed partner canvas. Not an observed brand colour.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-canvas",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-surface": {
+        "$type": "color",
+        "$value": "#FFFFFF",
+        "$description": "Proposed partner surface.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-surface",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-ink": {
+        "$type": "color",
+        "$value": "#14202E",
+        "$description": "Proposed partner ink.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-ink",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-secondary": {
+        "$type": "color",
+        "$value": "#4A5968",
+        "$description": "Proposed partner secondary text.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-secondary",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-action": {
+        "$type": "color",
+        "$value": "#1E3A5F",
+        "$description": "Proposed partner action.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-action",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-action-hover": {
+        "$type": "color",
+        "$value": "#162C49",
+        "$description": "Proposed partner action hover.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-action-hover",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-border": {
+        "$type": "color",
+        "$value": "#D5DDE6",
+        "$description": "Proposed partner hairline.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-border",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      },
+      "partner-border-strong": {
+        "$type": "color",
+        "$value": "#5C6B7C",
+        "$description": "Proposed partner control border.",
+        "$extensions": {
+          "lab": {
+            "css": "--primitive-partner-border-strong",
+            "origin": "proposal",
+            "status": "proposed",
+            "layer": "primitive"
+          }
+        }
+      }
+    },
+    "semantic": {
+      "light": {
+        "color-bg-canvas": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Page background.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-canvas",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "Panels and tables.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-raised": {
+          "$type": "color",
+          "$value": "{color.primitive.raised}",
+          "$description": "Hover and inset fill.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-raised",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Inverse block background.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-inverse",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-scrim": {
+          "$type": "color",
+          "$value": "{color.primitive.scrim}",
+          "$description": "Overlay scrim.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-scrim",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Primary text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-primary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-secondary": {
+          "$type": "color",
+          "$value": "{color.primitive.secondary}",
+          "$description": "Supporting text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-secondary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Text on an inverse block.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-inverse",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-on-action": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "Text on a primary action. The homepage label is white.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-on-action",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-link": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Link text. Homepage links use the same ink as body copy.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-link",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-disabled": {
+          "$type": "color",
+          "$value": "{color.primitive.disabled-text}",
+          "$description": "Disabled text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-disabled",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-default": {
+          "$type": "color",
+          "$value": "{color.primitive.border}",
+          "$description": "Quiet hairline.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-default",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-strong": {
+          "$type": "color",
+          "$value": "{color.primitive.border-strong}",
+          "$description": "Control and structural border.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-strong",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.action}",
+          "$description": "Primary action fill.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.action-hover}",
+          "$description": "Primary action hover.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-hover",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-pressed": {
+          "$type": "color",
+          "$value": "{color.primitive.action-pressed}",
+          "$description": "Primary action pressed.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-pressed",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-focus-ring": {
+          "$type": "color",
+          "$value": "{color.primitive.action}",
+          "$description": "Focus indicator.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-focus-ring",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-accent": {
+          "$type": "color",
+          "$value": "{color.primitive.accent}",
+          "$description": "Accent mark. Not for small text on this theme.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-accent",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success": {
+          "$type": "color",
+          "$value": "{color.primitive.success}",
+          "$description": "Success text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.success-surface}",
+          "$description": "Success surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning": {
+          "$type": "color",
+          "$value": "{color.primitive.warning}",
+          "$description": "Warning text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.warning-surface}",
+          "$description": "Warning surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error": {
+          "$type": "color",
+          "$value": "{color.primitive.error}",
+          "$description": "Error text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.error-surface}",
+          "$description": "Error surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-bg": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Disabled control fill.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-bg",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-border": {
+          "$type": "color",
+          "$value": "{color.primitive.border-strong}",
+          "$description": "Disabled control border.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-border",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        }
+      },
+      "dark": {
+        "color-bg-canvas": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-canvas}",
+          "$description": "Page background.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-canvas",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-surface}",
+          "$description": "Panels and tables.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-raised": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-raised}",
+          "$description": "Hover and inset fill.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-raised",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Inverse block background.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-inverse",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-scrim": {
+          "$type": "color",
+          "$value": "{color.primitive.scrim}",
+          "$description": "Overlay scrim.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-scrim",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Primary text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-primary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-secondary": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-secondary}",
+          "$description": "Supporting text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-secondary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Text on an inverse block.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-inverse",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-on-action": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "White label on the blue action. The homepage has no dark theme.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-on-action",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-link": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Link text on the dark canvas. The blue fails 4.5:1 here, so the link stays the light text colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-link",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-disabled": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-disabled}",
+          "$description": "Disabled text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-disabled",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-default": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-border}",
+          "$description": "Quiet hairline.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-default",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-strong": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-border-strong}",
+          "$description": "Control and structural border.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-strong",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.action}",
+          "$description": "Primary action fill. Same blue as the homepage button.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-action-hover}",
+          "$description": "Primary action hover.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-hover",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-pressed": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-action-pressed}",
+          "$description": "Primary action pressed.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-pressed",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-focus-ring": {
+          "$type": "color",
+          "$value": "{color.primitive.action}",
+          "$description": "Focus indicator. The blue passes 3:1 on the dark canvas.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-focus-ring",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-accent": {
+          "$type": "color",
+          "$value": "{color.primitive.accent}",
+          "$description": "Accent mark and large moments.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-accent",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-success}",
+          "$description": "Success text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-success-surface}",
+          "$description": "Success surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-warning}",
+          "$description": "Warning text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-warning-surface}",
+          "$description": "Warning surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-error}",
+          "$description": "Error text.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-error-surface}",
+          "$description": "Error surface.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error-surface",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-bg": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-canvas}",
+          "$description": "Disabled control fill.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-bg",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-border": {
+          "$type": "color",
+          "$value": "{color.primitive.dark-border-strong}",
+          "$description": "Disabled control border.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-border",
+              "origin": "derived",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        }
+      }
+    },
+    "product": {
+      "consumer": {
+        "color-bg-canvas": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-canvas}",
+          "$description": "Proposed product canvas. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-canvas",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-surface}",
+          "$description": "Proposed product surface. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-raised": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-surface}",
+          "$description": "Proposed product raised surface. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-raised",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-ink}",
+          "$description": "Proposed product primary text. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-secondary": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-secondary}",
+          "$description": "Proposed product secondary text. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-secondary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-on-action": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "Proposed product text on a primary action. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-on-action",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-link": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-action}",
+          "$description": "Proposed product link. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-link",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-default": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-border}",
+          "$description": "Proposed product hairline. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-default",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-strong": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-border-strong}",
+          "$description": "Proposed product control border. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-strong",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-action}",
+          "$description": "Proposed product action. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-action-hover}",
+          "$description": "Proposed product action hover. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-hover",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-pressed": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-action-hover}",
+          "$description": "Proposed product action pressed. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-pressed",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-focus-ring": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-action}",
+          "$description": "Proposed product focus ring. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-focus-ring",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-accent": {
+          "$type": "color",
+          "$value": "{color.primitive.consumer-mark}",
+          "$description": "Proposed product accent. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-accent",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Inverse block. The product modes keep the light ink. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-scrim": {
+          "$type": "color",
+          "$value": "{color.primitive.scrim}",
+          "$description": "Overlay scrim. The same scrim in every mode. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-scrim",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Text on an inverse block. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-disabled": {
+          "$type": "color",
+          "$value": "{color.primitive.disabled-text}",
+          "$description": "Disabled text. The product modes keep the light disabled text. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-disabled",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success": {
+          "$type": "color",
+          "$value": "{color.primitive.success}",
+          "$description": "Success text. The product modes keep the light status colour. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.success-surface}",
+          "$description": "Success surface. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning": {
+          "$type": "color",
+          "$value": "{color.primitive.warning}",
+          "$description": "Warning text. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.warning-surface}",
+          "$description": "Warning surface. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error": {
+          "$type": "color",
+          "$value": "{color.primitive.error}",
+          "$description": "Error text. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.error-surface}",
+          "$description": "Error surface. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-bg": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Disabled fill. The product modes keep the white canvas. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-bg",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-border": {
+          "$type": "color",
+          "$value": "{color.primitive.border-strong}",
+          "$description": "Disabled border. The product modes keep the light control border. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-border",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-1": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.06)",
+          "$description": "Shadow colour. The product modes keep the light ink shadow. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-1",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-2": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.08)",
+          "$description": "Shadow colour for elevation 2. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-2",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-3": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.16)",
+          "$description": "Shadow colour for elevation 3. consumer theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-3",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        }
+      },
+      "premium": {
+        "color-bg-canvas": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-canvas}",
+          "$description": "Proposed product canvas. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-canvas",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-surface}",
+          "$description": "Proposed product surface. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-raised": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-surface}",
+          "$description": "Proposed product raised surface. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-raised",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-ink}",
+          "$description": "Proposed product primary text. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-secondary": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-secondary}",
+          "$description": "Proposed product secondary text. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-secondary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-on-action": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "Proposed product text on a primary action. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-on-action",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-link": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-accent}",
+          "$description": "Proposed product link. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-link",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-default": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-border}",
+          "$description": "Proposed product hairline. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-default",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-strong": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-border-strong}",
+          "$description": "Proposed product control border. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-strong",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-ink}",
+          "$description": "Proposed product action. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Proposed product action hover. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-hover",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-pressed": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Proposed product action pressed. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-pressed",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-focus-ring": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-ink}",
+          "$description": "Proposed product focus ring. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-focus-ring",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-accent": {
+          "$type": "color",
+          "$value": "{color.primitive.premium-accent}",
+          "$description": "Proposed product accent. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-accent",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Inverse block. The product modes keep the light ink. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-scrim": {
+          "$type": "color",
+          "$value": "{color.primitive.scrim}",
+          "$description": "Overlay scrim. The same scrim in every mode. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-scrim",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Text on an inverse block. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-disabled": {
+          "$type": "color",
+          "$value": "{color.primitive.disabled-text}",
+          "$description": "Disabled text. The product modes keep the light disabled text. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-disabled",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success": {
+          "$type": "color",
+          "$value": "{color.primitive.success}",
+          "$description": "Success text. The product modes keep the light status colour. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.success-surface}",
+          "$description": "Success surface. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning": {
+          "$type": "color",
+          "$value": "{color.primitive.warning}",
+          "$description": "Warning text. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.warning-surface}",
+          "$description": "Warning surface. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error": {
+          "$type": "color",
+          "$value": "{color.primitive.error}",
+          "$description": "Error text. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.error-surface}",
+          "$description": "Error surface. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-bg": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Disabled fill. The product modes keep the white canvas. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-bg",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-border": {
+          "$type": "color",
+          "$value": "{color.primitive.border-strong}",
+          "$description": "Disabled border. The product modes keep the light control border. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-border",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-1": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.06)",
+          "$description": "Shadow colour. The product modes keep the light ink shadow. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-1",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-2": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.08)",
+          "$description": "Shadow colour for elevation 2. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-2",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-3": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.16)",
+          "$description": "Shadow colour for elevation 3. premium theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-3",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        }
+      },
+      "partner": {
+        "color-bg-canvas": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-canvas}",
+          "$description": "Proposed product canvas. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-canvas",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-surface}",
+          "$description": "Proposed product surface. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-raised": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-surface}",
+          "$description": "Proposed product raised surface. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-raised",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-ink}",
+          "$description": "Proposed product primary text. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-secondary": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-secondary}",
+          "$description": "Proposed product secondary text. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-secondary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-on-action": {
+          "$type": "color",
+          "$value": "{color.primitive.surface}",
+          "$description": "Proposed product text on a primary action. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-on-action",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-link": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action}",
+          "$description": "Proposed product link. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-link",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-default": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-border}",
+          "$description": "Proposed product hairline. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-default",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-border-strong": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-border-strong}",
+          "$description": "Proposed product control border. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-border-strong",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action}",
+          "$description": "Proposed product action. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-hover": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action-hover}",
+          "$description": "Proposed product action hover. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-hover",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-action-primary-pressed": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action-hover}",
+          "$description": "Proposed product action pressed. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-action-primary-pressed",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-focus-ring": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action}",
+          "$description": "Proposed product focus ring. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-focus-ring",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-accent": {
+          "$type": "color",
+          "$value": "{color.primitive.partner-action}",
+          "$description": "Proposed product accent. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-accent",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.ink}",
+          "$description": "Inverse block. The product modes keep the light ink. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-bg-scrim": {
+          "$type": "color",
+          "$value": "{color.primitive.scrim}",
+          "$description": "Overlay scrim. The same scrim in every mode. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-bg-scrim",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-inverse": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Text on an inverse block. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-inverse",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-text-disabled": {
+          "$type": "color",
+          "$value": "{color.primitive.disabled-text}",
+          "$description": "Disabled text. The product modes keep the light disabled text. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-text-disabled",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success": {
+          "$type": "color",
+          "$value": "{color.primitive.success}",
+          "$description": "Success text. The product modes keep the light status colour. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-success-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.success-surface}",
+          "$description": "Success surface. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-success-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning": {
+          "$type": "color",
+          "$value": "{color.primitive.warning}",
+          "$description": "Warning text. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-warning-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.warning-surface}",
+          "$description": "Warning surface. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-warning-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error": {
+          "$type": "color",
+          "$value": "{color.primitive.error}",
+          "$description": "Error text. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-status-error-surface": {
+          "$type": "color",
+          "$value": "{color.primitive.error-surface}",
+          "$description": "Error surface. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-status-error-surface",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-bg": {
+          "$type": "color",
+          "$value": "{color.primitive.canvas}",
+          "$description": "Disabled fill. The product modes keep the white canvas. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-bg",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-disabled-border": {
+          "$type": "color",
+          "$value": "{color.primitive.border-strong}",
+          "$description": "Disabled border. The product modes keep the light control border. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-disabled-border",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-1": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.06)",
+          "$description": "Shadow colour. The product modes keep the light ink shadow. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-1",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-2": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.08)",
+          "$description": "Shadow colour for elevation 2. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-2",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        },
+        "color-elevation-3": {
+          "$type": "color",
+          "$value": "rgb(40 40 40 / 0.16)",
+          "$description": "Shadow colour for elevation 3. partner theme. Not an observed ENTERTAINER colour.",
+          "$extensions": {
+            "lab": {
+              "css": "--color-elevation-3",
+              "origin": "proposal",
+              "status": "proposed",
+              "layer": "semantic"
+            }
+          }
+        }
+      }
+    }
+  },
+  "space": {
+    "space-0": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "No space.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-0",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-2": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Optical correction.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-2",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-4": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Tight inset.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-4",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-8": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Inline gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-8",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-12": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Compact stack.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-12",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-16": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Default stack and control padding.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-16",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-20": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Related block gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-20",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-24": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Group padding.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-24",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-32": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "Section inset.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-32",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-40": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "Large group gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-40",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-48": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "Page block start.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-48",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-64": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "Section gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-64",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-80": {
+      "$type": "dimension",
+      "$value": "80px",
+      "$description": "Major section gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-80",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-96": {
+      "$type": "dimension",
+      "$value": "96px",
+      "$description": "Page section.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-96",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-128": {
+      "$type": "dimension",
+      "$value": "128px",
+      "$description": "Exhibition space.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-128",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "space-padding-control": {
+      "$value": "{space.space-16}",
+      "$description": "Horizontal padding inside a control.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-padding-control",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "semantic"
+        }
+      }
+    },
+    "space-gap-stack": {
+      "$value": "{space.space-16}",
+      "$description": "Default vertical rhythm.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-gap-stack",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "semantic"
+        }
+      }
+    },
+    "space-gap-inline": {
+      "$value": "{space.space-8}",
+      "$description": "Default inline gap.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-gap-inline",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "semantic"
+        }
+      }
+    },
+    "space-section": {
+      "$value": "{space.space-80}",
+      "$description": "Space between page sections.",
+      "$extensions": {
+        "lab": {
+          "css": "--space-section",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "semantic"
+        }
+      }
+    }
+  },
+  "radius": {
+    "radius-0": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Square.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-0",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-4": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Tight corner.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-4",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-8": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Default control corner.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-8",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-12": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Card corner.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-12",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-16": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Sheet corner.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-16",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-24": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Large sheet corner.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-24",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "radius-full": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Pill. Reserved for chips, not general buttons.",
+      "$extensions": {
+        "lab": {
+          "css": "--radius-full",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "border": {
+    "border-width-1": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "Hairline and control border.",
+      "$extensions": {
+        "lab": {
+          "css": "--border-width-1",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "border-width-2": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Focus and active mark.",
+      "$extensions": {
+        "lab": {
+          "css": "--border-width-2",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "elevation": {
+    "color-elevation-1": {
+      "$type": "color",
+      "$value": "rgb(40 40 40 / 0.06)",
+      "$description": "Shadow colour for elevation 1. The offset and blur stay on the elevation token.",
+      "$extensions": {
+        "lab": {
+          "css": "--color-elevation-1",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "color-elevation-2": {
+      "$type": "color",
+      "$value": "rgb(40 40 40 / 0.08)",
+      "$description": "Shadow colour for elevation 2. The offset and blur stay on the elevation token.",
+      "$extensions": {
+        "lab": {
+          "css": "--color-elevation-2",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "color-elevation-3": {
+      "$type": "color",
+      "$value": "rgb(40 40 40 / 0.16)",
+      "$description": "Shadow colour for elevation 3. The offset and blur stay on the elevation token.",
+      "$extensions": {
+        "lab": {
+          "css": "--color-elevation-3",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "elevation-0": {
+      "$value": "none",
+      "$description": "No shadow. The page uses this.",
+      "$extensions": {
+        "lab": {
+          "css": "--elevation-0",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "elevation-1": {
+      "$value": "0 1px 2px var(--color-elevation-1)",
+      "$description": "Pressed-adjacent rest. Rarely used.",
+      "$extensions": {
+        "lab": {
+          "css": "--elevation-1",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "elevation-2": {
+      "$value": "0 12px 32px var(--color-elevation-2)",
+      "$description": "Dialogs and sheets.",
+      "$extensions": {
+        "lab": {
+          "css": "--elevation-2",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "elevation-3": {
+      "$value": "0 24px 48px var(--color-elevation-3)",
+      "$description": "Modal emphasis.",
+      "$extensions": {
+        "lab": {
+          "css": "--elevation-3",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "opacity": {
+    "opacity-0": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "Hidden.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-0",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "opacity-8": {
+      "$type": "number",
+      "$value": 0.08,
+      "$description": "Tint.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-8",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "opacity-16": {
+      "$type": "number",
+      "$value": 0.16,
+      "$description": "Hover tint.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-16",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "opacity-40": {
+      "$type": "number",
+      "$value": 0.4,
+      "$description": "Graphic disabled. Text uses a colour token instead, so contrast stays predictable.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-40",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "opacity-64": {
+      "$type": "number",
+      "$value": 0.64,
+      "$description": "Scrim strength.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-64",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "opacity-100": {
+      "$type": "number",
+      "$value": 1,
+      "$description": "Solid.",
+      "$extensions": {
+        "lab": {
+          "css": "--opacity-100",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "size": {
+    "size-icon-16": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Inline icon.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-icon-16",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "size-icon-20": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Control icon.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-icon-20",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "size-icon-24": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Standalone icon.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-icon-24",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "size-control-sm": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "Dense control. Not for primary touch targets.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-control-sm",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "size-target": {
+      "$type": "dimension",
+      "$value": "44px",
+      "$description": "Minimum touch target for primary controls.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-target",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "size-56": {
+      "$type": "dimension",
+      "$value": "56px",
+      "$description": "Large touch row.",
+      "$extensions": {
+        "lab": {
+          "css": "--size-56",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "zIndex": {
+    "z-base": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "Document flow.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-base",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-sticky": {
+      "$type": "number",
+      "$value": 20,
+      "$description": "Top bar and sticky section nav.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-sticky",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-overlay": {
+      "$type": "number",
+      "$value": 40,
+      "$description": "Scrim.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-overlay",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-inspector": {
+      "$type": "number",
+      "$value": 50,
+      "$description": "Inspector when it overlays.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-inspector",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-dialog": {
+      "$type": "number",
+      "$value": 60,
+      "$description": "Dialog and sheet.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-dialog",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-toast": {
+      "$type": "number",
+      "$value": 70,
+      "$description": "Toast.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-toast",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "z-skip": {
+      "$type": "number",
+      "$value": 80,
+      "$description": "Skip link.",
+      "$extensions": {
+        "lab": {
+          "css": "--z-skip",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "motion": {
+    "duration-instant": {
+      "$type": "duration",
+      "$value": "0ms",
+      "$description": "No perceptible wait.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-instant",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-fast": {
+      "$type": "duration",
+      "$value": "100ms",
+      "$description": "Colour and small state.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-fast",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-feedback": {
+      "$type": "duration",
+      "$value": "150ms",
+      "$description": "Hover, press, toggle.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-feedback",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-standard": {
+      "$type": "duration",
+      "$value": "250ms",
+      "$description": "Most component changes.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-standard",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-transition": {
+      "$type": "duration",
+      "$value": "350ms",
+      "$description": "Moving between views.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-transition",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-emphasis": {
+      "$type": "duration",
+      "$value": "500ms",
+      "$description": "A change the reader should notice.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-emphasis",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "duration-orchestrated": {
+      "$type": "duration",
+      "$value": "700ms",
+      "$description": "A longer sequence. Used on the motion page.",
+      "$extensions": {
+        "lab": {
+          "css": "--duration-orchestrated",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "ease-standard": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0,
+        0,
+        1
+      ],
+      "$description": "Default deceleration.",
+      "$extensions": {
+        "lab": {
+          "css": "--ease-standard",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "ease-entrance": {
+      "$type": "cubicBezier",
+      "$value": [
+        0,
+        0,
+        0.2,
+        1
+      ],
+      "$description": "Something arriving.",
+      "$extensions": {
+        "lab": {
+          "css": "--ease-entrance",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "ease-exit": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.4,
+        0,
+        1,
+        1
+      ],
+      "$description": "Something leaving.",
+      "$extensions": {
+        "lab": {
+          "css": "--ease-exit",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "ease-emphasis": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.2,
+        0.8,
+        0.2,
+        1
+      ],
+      "$description": "A deliberate overshoot-free emphasis.",
+      "$extensions": {
+        "lab": {
+          "css": "--ease-emphasis",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "motion-distance-sm": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Nudge.",
+      "$extensions": {
+        "lab": {
+          "css": "--motion-distance-sm",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "motion-distance-md": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Related element.",
+      "$extensions": {
+        "lab": {
+          "css": "--motion-distance-md",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "motion-distance-lg": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Section or sheet.",
+      "$extensions": {
+        "lab": {
+          "css": "--motion-distance-lg",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "motion-distance-xl": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Page transition.",
+      "$extensions": {
+        "lab": {
+          "css": "--motion-distance-xl",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "type": {
+    "font-size-display": {
+      "$type": "dimension",
+      "$value": "52px",
+      "$description": "Observed on the homepage. The main heading is 52px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-display",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-display": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "Observed on the homepage. The main heading line height is 64px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-display",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-display": {
+      "$value": "0em",
+      "$description": "Observed on the homepage. The main heading tracking is normal.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-display",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-display": {
+      "$type": "fontWeight",
+      "$value": 700,
+      "$description": "Observed on the homepage. The main heading weight is 700.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-display",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-h1": {
+      "$type": "dimension",
+      "$value": "44px",
+      "$description": "Observed on the homepage. Section headings are 44px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-h1",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-h1": {
+      "$type": "dimension",
+      "$value": "52px",
+      "$description": "Observed on the homepage. Section headings use a 52px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-h1",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-h1": {
+      "$type": "dimension",
+      "$value": "-0.5px",
+      "$description": "Observed on the homepage. Section headings use -0.5px tracking.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-h1",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-h1": {
+      "$type": "fontWeight",
+      "$value": 700,
+      "$description": "Observed on the homepage. Section headings are weight 700.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-h1",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-h2": {
+      "$type": "dimension",
+      "$value": "28px",
+      "$description": "Observed on the homepage. Membership prices are 28px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-h2",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-h2": {
+      "$type": "dimension",
+      "$value": "34px",
+      "$description": "Observed on the homepage. Membership prices use a 34px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-h2",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-h2": {
+      "$value": "0em",
+      "$description": "Observed on the homepage. Prices use normal tracking.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-h2",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-h2": {
+      "$type": "fontWeight",
+      "$value": 700,
+      "$description": "Observed on the homepage. Prices are weight 700.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-h2",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-h3": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Observed on the homepage. The savings line is 20px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-h3",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-h3": {
+      "$type": "dimension",
+      "$value": "26px",
+      "$description": "Observed on the homepage. The savings line uses a 26px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-h3",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-h3": {
+      "$value": "0em",
+      "$description": "Observed on the homepage. The savings line uses normal tracking.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-h3",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-h3": {
+      "$type": "fontWeight",
+      "$value": 700,
+      "$description": "Observed on the homepage. The savings line is weight 700.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-h3",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-h4": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Observed on the homepage. Body copy is 16px, and this heading uses that size.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-h4",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-h4": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Observed on the homepage. 16px copy uses a 20px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-h4",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-h4": {
+      "$value": "0em",
+      "$description": "Observed on the homepage. That copy uses normal tracking.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-h4",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-h4": {
+      "$type": "fontWeight",
+      "$value": 600,
+      "$description": "Observed on the homepage. Navigation and buttons are weight 600.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-h4",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-body-large": {
+      "$type": "dimension",
+      "$value": "18px",
+      "$description": "Not measured on the homepage. Kept from the earlier scale.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-body-large",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-body-large": {
+      "$type": "dimension",
+      "$value": "28px",
+      "$description": "Not measured on the homepage. Kept from the earlier scale.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-body-large",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-body-large": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Not measured on the homepage. Kept from the earlier scale.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-body-large",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-body": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Observed on the homepage. The members line is 16px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-body",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-body": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Observed on the homepage. The members line uses a 20px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-body",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-body": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Observed on the homepage. Body copy is weight 400.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-body",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-body-small": {
+      "$type": "dimension",
+      "$value": "15px",
+      "$description": "Observed on the homepage. Buttons and navigation are 15px. Category sentences were 14px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-body-small",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-body-small": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "Observed on the homepage. The 15px label uses a 20px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-body-small",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-body-small": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Body small weight. Buttons set their own 600.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-body-small",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-size-caption": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Observed on the homepage. The small membership line is 12px.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-size-caption",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-line-caption": {
+      "$type": "dimension",
+      "$value": "18px",
+      "$description": "Observed on the homepage. That line uses an 18px line.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-line-caption",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-tracking-caption": {
+      "$value": "0em",
+      "$description": "Observed on the homepage. That line uses normal tracking.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-tracking-caption",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-weight-caption": {
+      "$type": "fontWeight",
+      "$value": 400,
+      "$description": "Observed on the homepage. That line is weight 400.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-weight-caption",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-sans-stack": {
+      "$type": "fontFamily",
+      "$value": "var(--font-noto-sans), var(--font-noto-arabic), system-ui, sans-serif",
+      "$description": "Noto Sans for body and controls, as on the public homepage. Noto Sans Arabic follows for Arabic glyphs.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-sans-stack",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-display-stack": {
+      "$type": "fontFamily",
+      "$value": "var(--font-inter-tight), var(--font-noto-arabic), system-ui, sans-serif",
+      "$description": "Inter Tight for headings, as on the public homepage. Noto Sans Arabic follows for Arabic glyphs.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-display-stack",
+          "origin": "observed",
+          "status": "observed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-mono-stack": {
+      "$type": "fontFamily",
+      "$value": "var(--font-geist-mono), ui-monospace, monospace",
+      "$description": "Geist Mono for indexes, token names and timings.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-mono-stack",
+          "origin": "brief",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "font-arabic-stack": {
+      "$type": "fontFamily",
+      "$value": "var(--font-noto-arabic), var(--font-noto-sans), system-ui, sans-serif",
+      "$description": "Noto Sans Arabic leads when the page direction is Arabic. The homepage uses the same pair.",
+      "$extensions": {
+        "lab": {
+          "css": "--font-arabic-stack",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "grid": {
+    "grid-columns": {
+      "$type": "number",
+      "$value": 4,
+      "$description": "Mobile column count.",
+      "$extensions": {
+        "lab": {
+          "css": "--grid-columns",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "grid-gutter": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Mobile gutter.",
+      "$extensions": {
+        "lab": {
+          "css": "--grid-gutter",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "grid-margin": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "Mobile page margin.",
+      "$extensions": {
+        "lab": {
+          "css": "--grid-margin",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "content-max": {
+      "$type": "dimension",
+      "$value": "1120px",
+      "$description": "Maximum content width.",
+      "$extensions": {
+        "lab": {
+          "css": "--content-max",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "reading-max": {
+      "$type": "dimension",
+      "$value": "66ch",
+      "$description": "Reading measure.",
+      "$extensions": {
+        "lab": {
+          "css": "--reading-max",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "breakpoint-tablet": {
+      "$type": "dimension",
+      "$value": "768px",
+      "$description": "Tablet breakpoint. Media queries cannot read this variable, so the emitter writes the literal.",
+      "$extensions": {
+        "lab": {
+          "css": "--breakpoint-tablet",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    },
+    "breakpoint-desktop": {
+      "$type": "dimension",
+      "$value": "1200px",
+      "$description": "Desktop breakpoint.",
+      "$extensions": {
+        "lab": {
+          "css": "--breakpoint-desktop",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "primitive"
+        }
+      }
+    }
+  },
+  "component": {
+    "button-height": {
+      "$value": "{size.size-target}",
+      "$description": "Primary button height and touch target.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-height",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-height-sm": {
+      "$value": "{size.size-control-sm}",
+      "$description": "Dense button height. Avoid for lone touch targets.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-height-sm",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-padding-x": {
+      "$value": "{space.space-padding-control}",
+      "$description": "Button inline padding.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-padding-x",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-radius": {
+      "$value": "{radius.radius-8}",
+      "$description": "Button corner. Pills are not the default.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-radius",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-bg": {
+      "$value": "{color.semantic.light.color-action-primary}",
+      "$description": "Primary button fill.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-bg",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-bg-hover": {
+      "$value": "{color.semantic.light.color-action-primary-hover}",
+      "$description": "Primary button hover.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-bg-hover",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-bg-pressed": {
+      "$value": "{color.semantic.light.color-action-primary-pressed}",
+      "$description": "Primary button pressed.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-bg-pressed",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-fg": {
+      "$value": "{color.semantic.light.color-text-on-action}",
+      "$description": "Primary button text.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-fg",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-secondary-bg": {
+      "$value": "transparent",
+      "$description": "Secondary button fill.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-secondary-bg",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-secondary-fg": {
+      "$value": "{color.semantic.light.color-text-primary}",
+      "$description": "Secondary button text.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-secondary-fg",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-secondary-border": {
+      "$value": "{color.semantic.light.color-border-strong}",
+      "$description": "Secondary button border. The same outline as a chip. The homepage hairline is lighter and fails 3:1, so the component does not use it.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-secondary-border",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-font-size": {
+      "$value": "{type.font-size-body-small}",
+      "$description": "Medium button label. The homepage Buy Now label is 15px.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-font-size",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "button-font-size-sm": {
+      "$value": "{type.font-size-caption}",
+      "$description": "Small button label. The observed 12px caption size, at the same 600 weight, so Size S reads apart from the 15px label.",
+      "$extensions": {
+        "lab": {
+          "css": "--button-font-size-sm",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "nav-width": {
+      "$type": "dimension",
+      "$value": "240px",
+      "$description": "Section navigation width.",
+      "$extensions": {
+        "lab": {
+          "css": "--nav-width",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "inspector-width": {
+      "$type": "dimension",
+      "$value": "320px",
+      "$description": "Inspector width.",
+      "$extensions": {
+        "lab": {
+          "css": "--inspector-width",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "topbar-height": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "Top bar minimum height.",
+      "$extensions": {
+        "lab": {
+          "css": "--topbar-height",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    },
+    "focus-offset": {
+      "$type": "dimension",
+      "$value": "3px",
+      "$description": "Space between a control and its focus ring.",
+      "$extensions": {
+        "lab": {
+          "css": "--focus-offset",
+          "origin": "derived",
+          "status": "proposed",
+          "layer": "component"
+        }
+      }
+    }
+  }
+}

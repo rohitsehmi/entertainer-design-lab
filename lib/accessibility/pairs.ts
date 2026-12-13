@@ -1,0 +1,126 @@
+import type { ContrastExpectation } from "@/foundations/tokens/types";
+
+const lightText: Array<[string, string, string]> = [
+  ["--color-text-primary", "--color-bg-canvas", "Primary text on the canvas."],
+  ["--color-text-primary", "--color-bg-surface", "Primary text on a surface."],
+  ["--color-text-primary", "--color-bg-raised", "Primary text on a raised surface."],
+  ["--color-text-secondary", "--color-bg-canvas", "Secondary text on the canvas."],
+  ["--color-text-secondary", "--color-bg-surface", "Secondary text on a surface."],
+  ["--color-text-on-action", "--color-action-primary", "Label on a primary action."],
+  ["--color-text-on-action", "--color-action-primary-hover", "Label on a hovered primary action."],
+  ["--color-text-on-action", "--color-action-primary-pressed", "Label on a pressed primary action."],
+  ["--color-text-link", "--color-bg-canvas", "Link on the canvas."],
+  ["--color-text-link", "--color-bg-surface", "Link on a surface."],
+  ["--color-text-disabled", "--color-bg-canvas", "Disabled text on the canvas."],
+  ["--color-text-inverse", "--color-bg-inverse", "Inverse text."],
+  ["--color-status-success", "--color-bg-canvas", "Success text on the canvas."],
+  ["--color-status-success", "--color-status-success-surface", "Success text on its surface."],
+  ["--color-status-warning", "--color-bg-canvas", "Warning text on the canvas."],
+  ["--color-status-warning", "--color-status-warning-surface", "Warning text on its surface."],
+  ["--color-status-error", "--color-bg-canvas", "Error text on the canvas."],
+  ["--color-status-error", "--color-status-error-surface", "Error text on its surface."],
+];
+
+const lightUi: Array<[string, string, string, "pass" | "fail"]> = [
+  ["--color-focus-ring", "--color-bg-canvas", "Focus ring on the canvas.", "pass"],
+  ["--color-border-strong", "--color-bg-canvas", "Strong border on the canvas.", "pass"],
+  ["--color-border-strong", "--color-bg-surface", "Strong border on a surface.", "pass"],
+  ["--color-border-default", "--color-bg-canvas", "Specified hairline on the canvas. Kept, and not used as the only control boundary.", "fail"],
+  ["--color-border-default", "--color-bg-surface", "Specified hairline on white.", "fail"],
+  ["--color-accent", "--color-bg-canvas", "Accent as small text on the canvas. Refused.", "fail"],
+  ["--color-accent", "--color-bg-surface", "Accent as small text on white. Refused.", "fail"],
+];
+
+function textPairs(
+  mode: ContrastExpectation["mode"],
+  rows: Array<[string, string, string]>,
+): ContrastExpectation[] {
+  return rows.map(([fg, bg, note]) => ({
+    id: `${mode}-${fg}-on-${bg}`,
+    fg,
+    bg,
+    mode,
+    kind: "text" as const,
+    expect: "pass" as const,
+    note,
+  }));
+}
+
+export const contrastExpectations: ContrastExpectation[] = [
+  ...textPairs("light", lightText),
+  ...lightUi.map(([fg, bg, note, expect]) => ({
+    id: `light-${fg}-on-${bg}`,
+    fg,
+    bg,
+    mode: "light" as const,
+    kind: expect === "fail" && fg === "--color-accent" ? ("text" as const) : ("ui" as const),
+    expect,
+    note,
+  })),
+  ...textPairs("dark", [
+    ["--color-text-primary", "--color-bg-canvas", "Primary text on the dark canvas."],
+    ["--color-text-primary", "--color-bg-surface", "Primary text on a dark surface."],
+    ["--color-text-primary", "--color-bg-raised", "Primary text on a dark raised surface."],
+    ["--color-text-secondary", "--color-bg-canvas", "Secondary text on the dark canvas."],
+    ["--color-text-secondary", "--color-bg-surface", "Secondary text on a dark surface."],
+    ["--color-text-secondary", "--color-bg-raised", "Secondary text on a dark raised surface."],
+    ["--color-text-on-action", "--color-action-primary", "Label on a dark primary action."],
+    ["--color-text-on-action", "--color-action-primary-hover", "Label on a hovered dark action."],
+    ["--color-text-on-action", "--color-action-primary-pressed", "Label on a pressed dark action."],
+    ["--color-text-link", "--color-bg-canvas", "Link on the dark canvas."],
+    ["--color-text-disabled", "--color-bg-canvas", "Disabled text on the dark canvas."],
+    ["--color-text-inverse", "--color-bg-inverse", "Inverse text in dark theme."],
+    ["--color-status-success", "--color-bg-canvas", "Success text on the dark canvas."],
+    ["--color-status-success", "--color-status-success-surface", "Success text on its dark surface."],
+    ["--color-status-warning", "--color-bg-canvas", "Warning text on the dark canvas."],
+    ["--color-status-warning", "--color-status-warning-surface", "Warning text on its dark surface."],
+    ["--color-status-error", "--color-bg-canvas", "Error text on the dark canvas."],
+    ["--color-status-error", "--color-status-error-surface", "Error text on its dark surface."],
+  ]),
+  {
+    id: "dark-focus",
+    fg: "--color-focus-ring",
+    bg: "--color-bg-canvas",
+    mode: "dark",
+    kind: "ui",
+    expect: "pass",
+    note: "Focus ring on the dark canvas.",
+  },
+  {
+    id: "dark-border-strong",
+    fg: "--color-border-strong",
+    bg: "--color-bg-canvas",
+    mode: "dark",
+    kind: "ui",
+    expect: "pass",
+    note: "Strong border on the dark canvas.",
+  },
+  {
+    id: "dark-hairline",
+    fg: "--color-border-default",
+    bg: "--color-bg-canvas",
+    mode: "dark",
+    kind: "ui",
+    expect: "fail",
+    note: "Dark hairline is deliberately quiet, matching the light hairline.",
+  },
+  ...(["consumer", "premium", "partner"] as const).flatMap((mode) =>
+    textPairs(mode, [
+      ["--color-text-primary", "--color-bg-canvas", "Primary text."],
+      ["--color-text-secondary", "--color-bg-canvas", "Secondary text on the canvas."],
+      ["--color-text-secondary", "--color-bg-surface", "Secondary text on a surface."],
+      ["--color-text-on-action", "--color-action-primary", "Action label."],
+      ["--color-text-on-action", "--color-action-primary-hover", "Hovered action label."],
+      ["--color-text-link", "--color-bg-canvas", "Link text."],
+    ]),
+  ),
+  ...(["consumer", "premium", "partner"] as const).map((mode) => ({
+    id: `${mode}-border`,
+    fg: "--color-border-strong",
+    bg: "--color-bg-surface",
+    mode,
+    kind: "ui" as const,
+    expect: "pass" as const,
+    note: "Control border on the product surface.",
+  })),
+];

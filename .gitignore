@@ -12,6 +12,9 @@
 
 # testing
 /coverage
+/test-results
+/playwright-report
+/blob-report
 
 # next.js
 /.next/
@@ -19,6 +22,13 @@
 
 # production
 /build
+/storybook-static
+native/ios/build
+native/android/.gradle
+native/android/build
+native/android/app/build
+native/android/local.properties
+native/screenshots
 
 # misc
 .DS_Store

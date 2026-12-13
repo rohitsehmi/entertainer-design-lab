@@ -1,0 +1,503 @@
+/* Generated from foundations/tokens. Do not edit by hand. */
+/* Primitives, light semantics and component tokens. */
+:root {
+  --primitive-canvas: #FFFFFF;
+  --primitive-surface: #FFFFFF;
+  --primitive-ink: #282828;
+  --primitive-secondary: #737373;
+  --primitive-border: #C7C7C7;
+  --primitive-accent: #FFA400;
+  --primitive-action: #0866FF;
+  --primitive-raised: #FAFAFA;
+  --primitive-action-hover: #0056D6;
+  --primitive-action-pressed: #0047B5;
+  --primitive-border-strong: #8A8A8A;
+  --primitive-disabled-text: #767676;
+  --primitive-success: #0E6B3C;
+  --primitive-success-surface: #E5F5EC;
+  --primitive-warning: #7A4E09;
+  --primitive-warning-surface: #FBF4E6;
+  --primitive-error: #8E1D1D;
+  --primitive-error-surface: #FBECEC;
+  --primitive-scrim: rgb(40 40 40 / 0.64);
+  --primitive-dark-canvas: #161616;
+  --primitive-dark-surface: #1F1F1F;
+  --primitive-dark-raised: #2A2A2A;
+  --primitive-dark-secondary: #A3A3A3;
+  --primitive-dark-border: #2E2E2E;
+  --primitive-dark-border-strong: #6E6E6E;
+  --primitive-dark-disabled: #9A9A9A;
+  --primitive-dark-action-hover: #0056D6;
+  --primitive-dark-action-pressed: #0047B5;
+  --primitive-dark-success: #5DCAA0;
+  --primitive-dark-success-surface: #163028;
+  --primitive-dark-warning: #E7C48A;
+  --primitive-dark-warning-surface: #2A2418;
+  --primitive-dark-error: #F0B4AE;
+  --primitive-dark-error-surface: #2C1C1C;
+  --primitive-consumer-canvas: #F6F4F1;
+  --primitive-consumer-surface: #FFFDF9;
+  --primitive-consumer-ink: #1C1916;
+  --primitive-consumer-secondary: #5C564E;
+  --primitive-consumer-action: #1F3A34;
+  --primitive-consumer-action-hover: #163029;
+  --primitive-consumer-border: #E4DFD8;
+  --primitive-consumer-border-strong: #6F675F;
+  --primitive-consumer-mark: #C4A574;
+  --primitive-premium-canvas: #F3F1EC;
+  --primitive-premium-surface: #FBFAF7;
+  --primitive-premium-ink: #1A1A1A;
+  --primitive-premium-secondary: #5C564E;
+  --primitive-premium-border: #E6E1D8;
+  --primitive-premium-border-strong: #6E675F;
+  --primitive-premium-accent: #7A5B32;
+  --primitive-premium-mark: #C4A574;
+  --primitive-partner-canvas: #F4F6F8;
+  --primitive-partner-surface: #FFFFFF;
+  --primitive-partner-ink: #14202E;
+  --primitive-partner-secondary: #4A5968;
+  --primitive-partner-action: #1E3A5F;
+  --primitive-partner-action-hover: #162C49;
+  --primitive-partner-border: #D5DDE6;
+  --primitive-partner-border-strong: #5C6B7C;
+  --space-0: 0px;
+  --space-2: 2px;
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-40: 40px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-80: 80px;
+  --space-96: 96px;
+  --space-128: 128px;
+  --space-padding-control: var(--space-16);
+  --space-gap-stack: var(--space-16);
+  --space-gap-inline: var(--space-8);
+  --space-section: var(--space-80);
+  --radius-0: 0px;
+  --radius-4: 4px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-16: 16px;
+  --radius-24: 24px;
+  --radius-full: 9999px;
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --color-elevation-1: rgb(40 40 40 / 0.06);
+  --color-elevation-2: rgb(40 40 40 / 0.08);
+  --color-elevation-3: rgb(40 40 40 / 0.16);
+  --elevation-0: none;
+  --elevation-1: 0 1px 2px var(--color-elevation-1);
+  --elevation-2: 0 12px 32px var(--color-elevation-2);
+  --elevation-3: 0 24px 48px var(--color-elevation-3);
+  --opacity-0: 0;
+  --opacity-8: 0.08;
+  --opacity-16: 0.16;
+  --opacity-40: 0.4;
+  --opacity-64: 0.64;
+  --opacity-100: 1;
+  --size-icon-16: 16px;
+  --size-icon-20: 20px;
+  --size-icon-24: 24px;
+  --size-control-sm: 32px;
+  --size-target: 44px;
+  --size-56: 56px;
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-overlay: 40;
+  --z-inspector: 50;
+  --z-dialog: 60;
+  --z-toast: 70;
+  --z-skip: 80;
+  --duration-instant: 0ms;
+  --duration-fast: 100ms;
+  --duration-feedback: 150ms;
+  --duration-standard: 250ms;
+  --duration-transition: 350ms;
+  --duration-emphasis: 500ms;
+  --duration-orchestrated: 700ms;
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-entrance: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-emphasis: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --motion-distance-sm: 4px;
+  --motion-distance-md: 8px;
+  --motion-distance-lg: 16px;
+  --motion-distance-xl: 24px;
+  --font-size-display: 52px;
+  --font-line-display: 64px;
+  --font-tracking-display: 0em;
+  --font-weight-display: 700;
+  --font-size-h1: 44px;
+  --font-line-h1: 52px;
+  --font-tracking-h1: -0.5px;
+  --font-weight-h1: 700;
+  --font-size-h2: 28px;
+  --font-line-h2: 34px;
+  --font-tracking-h2: 0em;
+  --font-weight-h2: 700;
+  --font-size-h3: 20px;
+  --font-line-h3: 26px;
+  --font-tracking-h3: 0em;
+  --font-weight-h3: 700;
+  --font-size-h4: 16px;
+  --font-line-h4: 20px;
+  --font-tracking-h4: 0em;
+  --font-weight-h4: 600;
+  --font-size-body-large: 18px;
+  --font-line-body-large: 28px;
+  --font-weight-body-large: 400;
+  --font-size-body: 16px;
+  --font-line-body: 20px;
+  --font-weight-body: 400;
+  --font-size-body-small: 15px;
+  --font-line-body-small: 20px;
+  --font-weight-body-small: 400;
+  --font-size-caption: 12px;
+  --font-line-caption: 18px;
+  --font-tracking-caption: 0em;
+  --font-weight-caption: 400;
+  --font-sans-stack: var(--font-noto-sans), var(--font-noto-arabic), system-ui, sans-serif;
+  --font-display-stack: var(--font-inter-tight), var(--font-noto-arabic), system-ui, sans-serif;
+  --font-mono-stack: var(--font-geist-mono), ui-monospace, monospace;
+  --font-arabic-stack: var(--font-noto-arabic), var(--font-noto-sans), system-ui, sans-serif;
+  --grid-columns: 4;
+  --grid-gutter: 16px;
+  --grid-margin: 16px;
+  --content-max: 1120px;
+  --reading-max: 66ch;
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1200px;
+  --color-bg-canvas: var(--primitive-canvas);
+  --color-bg-surface: var(--primitive-surface);
+  --color-bg-raised: var(--primitive-raised);
+  --color-bg-inverse: var(--primitive-ink);
+  --color-bg-scrim: var(--primitive-scrim);
+  --color-text-primary: var(--primitive-ink);
+  --color-text-secondary: var(--primitive-secondary);
+  --color-text-inverse: var(--primitive-canvas);
+  --color-text-on-action: var(--primitive-surface);
+  --color-text-link: var(--primitive-ink);
+  --color-text-disabled: var(--primitive-disabled-text);
+  --color-border-default: var(--primitive-border);
+  --color-border-strong: var(--primitive-border-strong);
+  --color-action-primary: var(--primitive-action);
+  --color-action-primary-hover: var(--primitive-action-hover);
+  --color-action-primary-pressed: var(--primitive-action-pressed);
+  --color-focus-ring: var(--primitive-action);
+  --color-accent: var(--primitive-accent);
+  --color-status-success: var(--primitive-success);
+  --color-status-success-surface: var(--primitive-success-surface);
+  --color-status-warning: var(--primitive-warning);
+  --color-status-warning-surface: var(--primitive-warning-surface);
+  --color-status-error: var(--primitive-error);
+  --color-status-error-surface: var(--primitive-error-surface);
+  --color-disabled-bg: var(--primitive-canvas);
+  --color-disabled-border: var(--primitive-border-strong);
+  --button-height: var(--size-target);
+  --button-height-sm: var(--size-control-sm);
+  --button-padding-x: var(--space-padding-control);
+  --button-radius: var(--radius-8);
+  --button-bg: var(--color-action-primary);
+  --button-bg-hover: var(--color-action-primary-hover);
+  --button-bg-pressed: var(--color-action-primary-pressed);
+  --button-fg: var(--color-text-on-action);
+  --button-secondary-bg: transparent;
+  --button-secondary-fg: var(--color-text-primary);
+  --button-secondary-border: var(--color-border-strong);
+  --button-font-size: var(--font-size-body-small);
+  --button-font-size-sm: var(--font-size-caption);
+  --nav-width: 240px;
+  --inspector-width: 320px;
+  --topbar-height: 64px;
+  --focus-offset: 3px;
+  color-scheme: light;
+}
+
+/* Dark semantics override the light roles. The shadow strings are restated so they read this mode. */
+[data-theme="dark"] {
+  --color-bg-canvas: var(--primitive-dark-canvas);
+  --color-bg-surface: var(--primitive-dark-surface);
+  --color-bg-raised: var(--primitive-dark-raised);
+  --color-bg-inverse: var(--primitive-canvas);
+  --color-bg-scrim: var(--primitive-scrim);
+  --color-text-primary: var(--primitive-canvas);
+  --color-text-secondary: var(--primitive-dark-secondary);
+  --color-text-inverse: var(--primitive-ink);
+  --color-text-on-action: var(--primitive-surface);
+  --color-text-link: var(--primitive-canvas);
+  --color-text-disabled: var(--primitive-dark-disabled);
+  --color-border-default: var(--primitive-dark-border);
+  --color-border-strong: var(--primitive-dark-border-strong);
+  --color-action-primary: var(--primitive-action);
+  --color-action-primary-hover: var(--primitive-dark-action-hover);
+  --color-action-primary-pressed: var(--primitive-dark-action-pressed);
+  --color-focus-ring: var(--primitive-action);
+  --color-accent: var(--primitive-accent);
+  --color-status-success: var(--primitive-dark-success);
+  --color-status-success-surface: var(--primitive-dark-success-surface);
+  --color-status-warning: var(--primitive-dark-warning);
+  --color-status-warning-surface: var(--primitive-dark-warning-surface);
+  --color-status-error: var(--primitive-dark-error);
+  --color-status-error-surface: var(--primitive-dark-error-surface);
+  --color-disabled-bg: var(--primitive-dark-canvas);
+  --color-disabled-border: var(--primitive-dark-border-strong);
+  --color-elevation-1: rgb(0 0 0 / 0.4);
+  --color-elevation-2: rgb(0 0 0 / 0.36);
+  --color-elevation-3: rgb(0 0 0 / 0.48);
+  --elevation-1: 0 1px 2px var(--color-elevation-1);
+  --elevation-2: 0 12px 32px var(--color-elevation-2);
+  --elevation-3: 0 24px 48px var(--color-elevation-3);
+  color-scheme: dark;
+}
+
+/* Compact density changes space, not hit targets or type. */
+[data-density="compact"] {
+  --space-4: 2px;
+  --space-8: 4px;
+  --space-12: 8px;
+  --space-16: 12px;
+  --space-20: 16px;
+  --space-24: 16px;
+  --space-32: 24px;
+  --space-40: 32px;
+  --space-48: 32px;
+  --space-64: 48px;
+  --space-80: 64px;
+  --space-96: 64px;
+  --space-128: 96px;
+}
+
+/* Proposed consumer theme. Scoped to a frame, not the lab chrome. Status, disabled and elevation stay on the light paints, as in the Figma mode. */
+[data-product-theme="consumer"] {
+  --color-bg-canvas: var(--primitive-consumer-canvas);
+  --color-bg-surface: var(--primitive-consumer-surface);
+  --color-bg-raised: var(--primitive-consumer-surface);
+  --color-text-primary: var(--primitive-consumer-ink);
+  --color-text-secondary: var(--primitive-consumer-secondary);
+  --color-text-on-action: var(--primitive-surface);
+  --color-text-link: var(--primitive-consumer-action);
+  --color-border-default: var(--primitive-consumer-border);
+  --color-border-strong: var(--primitive-consumer-border-strong);
+  --color-action-primary: var(--primitive-consumer-action);
+  --color-action-primary-hover: var(--primitive-consumer-action-hover);
+  --color-action-primary-pressed: var(--primitive-consumer-action-hover);
+  --color-focus-ring: var(--primitive-consumer-action);
+  --color-accent: var(--primitive-consumer-mark);
+  --color-bg-inverse: var(--primitive-ink);
+  --color-bg-scrim: var(--primitive-scrim);
+  --color-text-inverse: var(--primitive-canvas);
+  --color-text-disabled: var(--primitive-disabled-text);
+  --color-status-success: var(--primitive-success);
+  --color-status-success-surface: var(--primitive-success-surface);
+  --color-status-warning: var(--primitive-warning);
+  --color-status-warning-surface: var(--primitive-warning-surface);
+  --color-status-error: var(--primitive-error);
+  --color-status-error-surface: var(--primitive-error-surface);
+  --color-disabled-bg: var(--primitive-canvas);
+  --color-disabled-border: var(--primitive-border-strong);
+  --color-elevation-1: rgb(40 40 40 / 0.06);
+  --color-elevation-2: rgb(40 40 40 / 0.08);
+  --color-elevation-3: rgb(40 40 40 / 0.16);
+  --elevation-1: 0 1px 2px var(--color-elevation-1);
+  --elevation-2: 0 12px 32px var(--color-elevation-2);
+  --elevation-3: 0 24px 48px var(--color-elevation-3);
+}
+
+/* Proposed premium theme. Scoped to a frame, not the lab chrome. Status, disabled and elevation stay on the light paints, as in the Figma mode. */
+[data-product-theme="premium"] {
+  --color-bg-canvas: var(--primitive-premium-canvas);
+  --color-bg-surface: var(--primitive-premium-surface);
+  --color-bg-raised: var(--primitive-premium-surface);
+  --color-text-primary: var(--primitive-premium-ink);
+  --color-text-secondary: var(--primitive-premium-secondary);
+  --color-text-on-action: var(--primitive-surface);
+  --color-text-link: var(--primitive-premium-accent);
+  --color-border-default: var(--primitive-premium-border);
+  --color-border-strong: var(--primitive-premium-border-strong);
+  --color-action-primary: var(--primitive-premium-ink);
+  --color-action-primary-hover: var(--primitive-ink);
+  --color-action-primary-pressed: var(--primitive-ink);
+  --color-focus-ring: var(--primitive-premium-ink);
+  --color-accent: var(--primitive-premium-accent);
+  --color-bg-inverse: var(--primitive-ink);
+  --color-bg-scrim: var(--primitive-scrim);
+  --color-text-inverse: var(--primitive-canvas);
+  --color-text-disabled: var(--primitive-disabled-text);
+  --color-status-success: var(--primitive-success);
+  --color-status-success-surface: var(--primitive-success-surface);
+  --color-status-warning: var(--primitive-warning);
+  --color-status-warning-surface: var(--primitive-warning-surface);
+  --color-status-error: var(--primitive-error);
+  --color-status-error-surface: var(--primitive-error-surface);
+  --color-disabled-bg: var(--primitive-canvas);
+  --color-disabled-border: var(--primitive-border-strong);
+  --color-elevation-1: rgb(40 40 40 / 0.06);
+  --color-elevation-2: rgb(40 40 40 / 0.08);
+  --color-elevation-3: rgb(40 40 40 / 0.16);
+  --elevation-1: 0 1px 2px var(--color-elevation-1);
+  --elevation-2: 0 12px 32px var(--color-elevation-2);
+  --elevation-3: 0 24px 48px var(--color-elevation-3);
+}
+
+/* Proposed partner theme. Scoped to a frame, not the lab chrome. Status, disabled and elevation stay on the light paints, as in the Figma mode. */
+[data-product-theme="partner"] {
+  --color-bg-canvas: var(--primitive-partner-canvas);
+  --color-bg-surface: var(--primitive-partner-surface);
+  --color-bg-raised: var(--primitive-partner-surface);
+  --color-text-primary: var(--primitive-partner-ink);
+  --color-text-secondary: var(--primitive-partner-secondary);
+  --color-text-on-action: var(--primitive-surface);
+  --color-text-link: var(--primitive-partner-action);
+  --color-border-default: var(--primitive-partner-border);
+  --color-border-strong: var(--primitive-partner-border-strong);
+  --color-action-primary: var(--primitive-partner-action);
+  --color-action-primary-hover: var(--primitive-partner-action-hover);
+  --color-action-primary-pressed: var(--primitive-partner-action-hover);
+  --color-focus-ring: var(--primitive-partner-action);
+  --color-accent: var(--primitive-partner-action);
+  --color-bg-inverse: var(--primitive-ink);
+  --color-bg-scrim: var(--primitive-scrim);
+  --color-text-inverse: var(--primitive-canvas);
+  --color-text-disabled: var(--primitive-disabled-text);
+  --color-status-success: var(--primitive-success);
+  --color-status-success-surface: var(--primitive-success-surface);
+  --color-status-warning: var(--primitive-warning);
+  --color-status-warning-surface: var(--primitive-warning-surface);
+  --color-status-error: var(--primitive-error);
+  --color-status-error-surface: var(--primitive-error-surface);
+  --color-disabled-bg: var(--primitive-canvas);
+  --color-disabled-border: var(--primitive-border-strong);
+  --color-elevation-1: rgb(40 40 40 / 0.06);
+  --color-elevation-2: rgb(40 40 40 / 0.08);
+  --color-elevation-3: rgb(40 40 40 / 0.16);
+  --elevation-1: 0 1px 2px var(--color-elevation-1);
+  --elevation-2: 0 12px 32px var(--color-elevation-2);
+  --elevation-3: 0 24px 48px var(--color-elevation-3);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --grid-columns: 8;
+    --grid-gutter: 20px;
+    --grid-margin: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --grid-columns: 12;
+    --grid-gutter: 24px;
+    --grid-margin: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-feedback: 0ms;
+    --duration-standard: 0ms;
+    --duration-transition: 0ms;
+    --duration-emphasis: 0ms;
+    --duration-orchestrated: 0ms;
+    --motion-distance-sm: 0px;
+    --motion-distance-md: 0px;
+    --motion-distance-lg: 0px;
+    --motion-distance-xl: 0px;
+  }
+}
+
+.type-display {
+  font-weight: var(--font-weight-display);
+  letter-spacing: var(--font-tracking-display);
+  font-size: 40px;
+  line-height: 48px;
+}
+
+.type-h1 {
+  font-weight: var(--font-weight-h1);
+  letter-spacing: var(--font-tracking-h1);
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.type-h2 {
+  font-weight: var(--font-weight-h2);
+  letter-spacing: var(--font-tracking-h2);
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.type-h3 {
+  font-weight: var(--font-weight-h3);
+  letter-spacing: var(--font-tracking-h3);
+  font-size: var(--font-size-h3);
+  line-height: var(--font-line-h3);
+}
+
+.type-h4 {
+  font-weight: var(--font-weight-h4);
+  letter-spacing: var(--font-tracking-h4);
+  font-size: var(--font-size-h4);
+  line-height: var(--font-line-h4);
+}
+
+.type-body-large {
+  font-weight: var(--font-weight-body-large);
+  font-size: var(--font-size-body-large);
+  line-height: var(--font-line-body-large);
+}
+
+.type-body {
+  font-weight: var(--font-weight-body);
+  font-size: var(--font-size-body);
+  line-height: var(--font-line-body);
+}
+
+.type-body-small {
+  font-weight: var(--font-weight-body-small);
+  font-size: var(--font-size-body-small);
+  line-height: var(--font-line-body-small);
+}
+
+.type-caption {
+  font-weight: var(--font-weight-caption);
+  letter-spacing: var(--font-tracking-caption);
+  font-size: var(--font-size-caption);
+  line-height: var(--font-line-caption);
+}
+
+@media (min-width: 768px) {
+  .type-display {
+    font-size: 52px;
+    line-height: 64px;
+  }
+  .type-h1 {
+    font-size: 44px;
+    line-height: 52px;
+  }
+  .type-h2 {
+    font-size: 28px;
+    line-height: 34px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .type-display {
+    font-size: var(--font-size-display);
+    line-height: var(--font-line-display);
+  }
+  .type-h1 {
+    font-size: var(--font-size-h1);
+    line-height: var(--font-line-h1);
+  }
+  .type-h2 {
+    font-size: var(--font-size-h2);
+    line-height: var(--font-line-h2);
+  }
+}

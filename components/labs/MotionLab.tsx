@@ -57,6 +57,40 @@ const studies = [
 
 type StudyId = (typeof studies)[number]["id"];
 
+function bringStageIntoView(stage: HTMLElement) {
+  const parent = scrollParent(stage);
+  const rect = stage.getBoundingClientRect();
+  if (!parent) {
+    if (rect.top < 0 || rect.bottom > window.innerHeight) stage.scrollIntoView({ block: "nearest", behavior: "auto" });
+    return;
+  }
+  const parentRect = parent.getBoundingClientRect();
+  const pad = 16;
+  if (rect.top < parentRect.top + pad) parent.scrollTop -= parentRect.top + pad - rect.top;
+  else if (rect.bottom > parentRect.bottom - pad) parent.scrollTop += rect.bottom - (parentRect.bottom - pad);
+}
+
+function scrollParent(node: HTMLElement) {
+  let current = node.parentElement;
+  while (current) {
+    const overflow = getComputedStyle(current).overflowY;
+    if (overflow === "auto" || overflow === "scroll") return current;
+    current = current.parentElement;
+  }
+  return null;
+}
+
+function afterPaint(run: () => void) {
+  let second = 0;
+  const first = window.requestAnimationFrame(() => {
+    second = window.requestAnimationFrame(run);
+  });
+  return () => {
+    window.cancelAnimationFrame(first);
+    window.cancelAnimationFrame(second);
+  };
+}
+
 export function MotionLab() {
   const osReduced = useReducedMotion();
   const [study, setStudy] = useState<StudyId>("redemption");
@@ -64,6 +98,7 @@ export function MotionLab() {
   const [resting, setResting] = useState(false);
   const [previewReduced, setPreviewReduced] = useState(false);
   const readoutRef = useRef<HTMLElement>(null);
+  const stageRef = useRef<HTMLDivElement>(null);
   const reduced = osReduced || previewReduced;
   const current = studies.find((item) => item.id === study) ?? studies[0];
 
@@ -73,6 +108,11 @@ export function MotionLab() {
     const tokens = readMotionTokens();
     node.textContent = current.tokens.map((name) => `${name} ${tokens.raw(name) || "missing"}`).join(" · ");
   }, [current, reduced]);
+
+  useLayoutEffect(() => {
+    const stage = stageRef.current;
+    if (stage) bringStageIntoView(stage);
+  }, [runId, study]);
 
   return (
     <div className="component-lab">
@@ -130,7 +170,7 @@ export function MotionLab() {
         {osReduced ? "The browser is asking for reduced motion." : "The browser is allowing motion."}{" "}
         {previewReduced ? "Reduced motion is on. This stays put." : ""}
       </p>
-      <div className="component-stage motion-study" data-study={study}>
+      <div className="component-stage motion-study" data-study={study} ref={stageRef}>
         {study === "redemption" ? <RedemptionStudy key={`${runId}-${resting}-${reduced}`} resting={resting} reduced={reduced} /> : null}
         {study === "favourite" ? <FavouriteStudy key={`${runId}-${resting}-${reduced}`} reduced={reduced} startSaved={!resting} /> : null}
         {study === "loading" ? <LoadingStudy key={`${runId}-${resting}-${reduced}`} resting={resting} reduced={reduced} /> : null}
@@ -169,14 +209,22 @@ function RedemptionStudy({ resting, reduced }: { resting: boolean; reduced: bool
     const tokens = readMotionTokens();
     const distance = reduced ? 0 : tokens.px("--motion-distance-lg");
     const duration = reduced || resting ? 0 : tokens.seconds("--duration-emphasis");
+    const end = resting ? distance : 0;
+    let cancelled = false;
+    let tween: gsap.core.Tween | undefined;
     const ctx = gsap.context(() => {
-      gsap.fromTo(
-        node,
-        { y: distance },
-        { y: resting ? distance : 0, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) },
-      );
+      gsap.set(node, { y: distance });
     });
-    return () => ctx.revert();
+    const cancelFrame = afterPaint(() => {
+      if (cancelled) return;
+      tween = gsap.to(node, { y: end, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) });
+    });
+    return () => {
+      cancelled = true;
+      cancelFrame();
+      tween?.kill();
+      ctx.revert();
+    };
   }, [reduced, resting]);
 
   return (
@@ -199,8 +247,17 @@ function FavouriteStudy({ reduced, startSaved }: { reduced: boolean; startSaved:
     if (!node) return;
     const tokens = readMotionTokens();
     const duration = reduced ? 0 : tokens.seconds("--duration-feedback");
-    const control = animate(node, { opacity: saved ? 1 : 0 }, { duration, ease: tokens.bezier("--ease-standard") });
-    return () => control.stop();
+    let cancelled = false;
+    let control: ReturnType<typeof animate> | undefined;
+    const cancelFrame = afterPaint(() => {
+      if (cancelled) return;
+      control = animate(node, { opacity: saved ? 1 : 0 }, { duration, ease: tokens.bezier("--ease-standard") });
+    });
+    return () => {
+      cancelled = true;
+      cancelFrame();
+      control?.stop();
+    };
   }, [reduced, saved]);
 
   return (
@@ -233,10 +290,19 @@ function LoadingStudy({ resting, reduced }: { resting: boolean; reduced: boolean
     if (!node) return;
     const tokens = readMotionTokens();
     const duration = reduced || resting ? 0 : tokens.seconds("--duration-standard");
-    node.style.opacity = resting ? "0" : "0";
+    node.style.opacity = "0";
     if (resting) return;
-    const control = animate(node, { opacity: 1 }, { duration, ease: tokens.bezier("--ease-entrance") });
-    return () => control.stop();
+    let cancelled = false;
+    let control: ReturnType<typeof animate> | undefined;
+    const cancelFrame = afterPaint(() => {
+      if (cancelled) return;
+      control = animate(node, { opacity: 1 }, { duration, ease: tokens.bezier("--ease-entrance") });
+    });
+    return () => {
+      cancelled = true;
+      cancelFrame();
+      control?.stop();
+    };
   }, [reduced, resting]);
 
   if (resting) {
@@ -260,14 +326,22 @@ function SheetStudy({ resting, reduced }: { resting: boolean; reduced: boolean }
     const tokens = readMotionTokens();
     const hidden = resting && !reduced;
     const duration = reduced || resting ? 0 : tokens.seconds("--duration-transition");
+    const from = hidden || !reduced ? 100 : 0;
+    let cancelled = false;
+    let tween: gsap.core.Tween | undefined;
     const ctx = gsap.context(() => {
-      if (hidden) {
-        gsap.set(node, { yPercent: 100 });
-        return;
-      }
-      gsap.fromTo(node, { yPercent: reduced ? 0 : 100 }, { yPercent: 0, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) });
+      gsap.set(node, { yPercent: from });
     });
-    return () => ctx.revert();
+    const cancelFrame = afterPaint(() => {
+      if (cancelled || hidden) return;
+      tween = gsap.to(node, { yPercent: 0, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) });
+    });
+    return () => {
+      cancelled = true;
+      cancelFrame();
+      tween?.kill();
+      ctx.revert();
+    };
   }, [reduced, resting]);
 
   return (
@@ -293,10 +367,22 @@ function DetailStudy({ resting, reduced }: { resting: boolean; reduced: boolean 
     const dir = document.documentElement.dir === "rtl" ? -1 : 1;
     const from = reduced ? 0 : dir * tokens.px("--motion-distance-xl");
     const duration = reduced || resting ? 0 : tokens.seconds("--duration-transition");
+    const end = resting ? from : 0;
+    let cancelled = false;
+    let tween: gsap.core.Tween | undefined;
     const ctx = gsap.context(() => {
-      gsap.fromTo(node, { x: from }, { x: resting ? from : 0, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) });
+      gsap.set(node, { x: from });
     });
-    return () => ctx.revert();
+    const cancelFrame = afterPaint(() => {
+      if (cancelled) return;
+      tween = gsap.to(node, { x: end, duration, ease: tokenEase("entrance", tokens.bezier("--ease-entrance")) });
+    });
+    return () => {
+      cancelled = true;
+      cancelFrame();
+      tween?.kill();
+      ctx.revert();
+    };
   }, [reduced, resting]);
 
   return (

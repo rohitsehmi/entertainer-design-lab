@@ -1453,6 +1453,12 @@ html[dir="rtl"] .motion-readout {
   border-radius: var(--radius-16);
 }
 
+.motion-study {
+  min-height: 0;
+  scroll-margin-top: calc(var(--topbar-height) + var(--space-16));
+  scroll-margin-bottom: var(--space-24);
+}
+
 .offer-card,
 .membership-card {
   width: min(100%, 360px);
@@ -1882,16 +1888,13 @@ html[dir="rtl"] .motion-readout {
 .sheet-study {
   position: relative;
   width: 100%;
-  min-height: 280px;
   overflow: hidden;
   border-radius: var(--radius-16);
   background: var(--color-bg-raised);
 }
 
 .sheet-study-panel {
-  position: absolute;
-  inset-inline: 0;
-  bottom: 0;
+  position: relative;
   display: grid;
   gap: var(--space-8);
   padding: var(--space-16) var(--space-24) var(--space-24);

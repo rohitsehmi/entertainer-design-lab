@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useSyncExternalStore, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import { Button, buttonClass } from "@/components/ui/Button";
 import { buildDtcgDocument, catalog, colorPrimitives, motionPrimitives, radiusPrimitives, resolveToken, spacePrimitives } from "@/foundations/tokens";
 import { contrastRatio, contrastThreshold, formatRatio, sameColor } from "@/lib/accessibility/contrast";
@@ -350,12 +350,11 @@ function MotionSection() {
   const reduced = useReducedMotion();
   const { locale } = useLab();
   const [moved, setMoved] = useState(false);
+  const played = useRef(false);
+  const distances = motionPrimitives.filter((token) => token.css.startsWith("--motion-distance-"));
   const durations = motionPrimitives.filter((token) => token.css.startsWith("--duration-") && token.css !== "--duration-instant");
   const easings = motionPrimitives.filter((token) => token.css.startsWith("--ease-"));
-  const [duration, setDuration] = useState(durations[3]?.css ?? "--duration-transition");
-  const [easing, setEasing] = useState(easings[0]?.css ?? "--ease-standard");
-  const travel = locale === "ar" ? "calc(var(--motion-distance-lg) * -1)" : "var(--motion-distance-lg)";
-  const activeEase = easings.find((token) => token.css === easing);
+  const direction = locale === "ar" ? -1 : 1;
 
   function replay() {
     setMoved(false);
@@ -364,54 +363,87 @@ function MotionSection() {
     });
   }
 
+  useEffect(() => {
+    const node = document.getElementById("motion");
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting || played.current) return;
+        played.current = true;
+        replay();
+      },
+      { threshold: 0.35 },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <Section
       id="motion"
       title="Motion"
-      dek="Duration, easing and distance. Reduced motion sets them to zero."
+      dek="Distance, duration and easing, played together. Reduced motion sets them to zero."
     >
-      <div className="motion-stage">
-        <div
-          className="motion-square"
-          style={{
-            transform: moved ? `translate3d(${travel}, 0, 0)` : "none",
-            transitionProperty: "transform",
-            transitionDuration: `var(${duration})`,
-            transitionTimingFunction: `var(${easing})`,
-          }}
-        />
-        <p className="motion-readout type-caption mono">
-          {moved ? "Moved" : "Rest"} · {duration} · {easing}
-          {reduced ? " · reduced motion is on" : ""}
-        </p>
+      <div className="motion-examples">
+        <div className="motion-example">
+          <h3 className="type-h4">Distance</h3>
+          <p className="motion-note type-caption secondary">One duration. Each mark travels its own distance.</p>
+          <div className="motion-rows">
+            {distances.map((token) => (
+              <MotionRow
+                key={token.css}
+                label={token.css.replace("--motion-distance-", "")}
+                detail={token.description.replace(/\.$/, "")}
+                distance={token.css}
+                duration="--duration-emphasis"
+                ease="--ease-standard"
+                moved={moved}
+                direction={direction}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="motion-example">
+          <h3 className="type-h4">Duration</h3>
+          <p className="motion-note type-caption secondary">One distance. Each mark takes its own time.</p>
+          <div className="motion-rows">
+            {durations.map((token) => (
+              <MotionRow
+                key={token.css}
+                label={token.css.replace("--duration-", "")}
+                detail={token.value}
+                distance="--motion-distance-xl"
+                duration={token.css}
+                ease="--ease-standard"
+                moved={moved}
+                direction={direction}
+              />
+            ))}
+          </div>
+        </div>
+        <div className="motion-example">
+          <h3 className="type-h4">Easing</h3>
+          <p className="motion-note type-caption secondary">One distance and duration. Each mark arrives on its own curve.</p>
+          <div className="motion-rows">
+            {easings.map((token) => (
+              <MotionRow
+                key={token.css}
+                label={token.css.replace("--ease-", "")}
+                detail={token.description.replace(/\.$/, "")}
+                distance="--motion-distance-xl"
+                duration="--duration-emphasis"
+                ease={token.css}
+                moved={moved}
+                direction={direction}
+                curve={token.value}
+              />
+            ))}
+          </div>
+        </div>
       </div>
-      {activeEase ? <EasingCurve value={activeEase.value} /> : null}
-      <div className="filter-row" role="group" aria-label="Duration">
-        {durations.map((token) => (
-          <button
-            key={token.css}
-            type="button"
-            className={buttonClass(duration === token.css ? "primary" : "ghost", "sm")}
-            aria-pressed={duration === token.css}
-            onClick={() => setDuration(token.css)}
-          >
-            {token.css.replace("--duration-", "")}
-          </button>
-        ))}
-      </div>
-      <div className="filter-row" role="group" aria-label="Easing">
-        {easings.map((token) => (
-          <button
-            key={token.css}
-            type="button"
-            className={buttonClass(easing === token.css ? "primary" : "ghost", "sm")}
-            aria-pressed={easing === token.css}
-            onClick={() => setEasing(token.css)}
-          >
-            {token.css.replace("--ease-", "")}
-          </button>
-        ))}
-      </div>
+      <p className="motion-readout type-caption">
+        {reduced ? "Reduced motion is on. These stay put." : moved ? "Played." : "At rest."}
+      </p>
       <div className="control-row">
         <Button variant="secondary" onClick={replay}>
           Replay
@@ -424,17 +456,58 @@ function MotionSection() {
   );
 }
 
+function MotionRow({
+  label,
+  detail,
+  distance,
+  duration,
+  ease,
+  moved,
+  direction,
+  curve,
+}: {
+  label: string;
+  detail: string;
+  distance: string;
+  duration: string;
+  ease: string;
+  moved: boolean;
+  direction: 1 | -1;
+  curve?: string;
+}) {
+  const shift = direction < 0 ? `calc(var(${distance}) * -1)` : `var(${distance})`;
+  const style = {
+    "--row-duration": `var(${duration})`,
+    "--row-ease": `var(${ease})`,
+    transform: moved ? `translate3d(${shift}, 0, 0)` : "none",
+  } as CSSProperties;
+
+  return (
+    <div className="motion-row">
+      <div className="motion-label">
+        {curve ? <EasingCurve value={curve} /> : null}
+        <p className="type-caption">{label}</p>
+        <p className="type-caption secondary">{detail}</p>
+      </div>
+      <div className="motion-track" dir={direction < 0 ? "rtl" : "ltr"}>
+        <span className="motion-ghost" style={{ insetInlineStart: `calc(4px + var(${distance}))` }} />
+        <span className="motion-mark" style={style} />
+      </div>
+    </div>
+  );
+}
+
 function EasingCurve({ value }: { value: string }) {
   const numbers = value.match(/-?\d*\.?\d+/g)?.map(Number) ?? [0, 0, 1, 1];
   const [x1, y1, x2, y2] = numbers;
-  const width = 160;
-  const height = 96;
-  const pad = 12;
+  const width = 56;
+  const height = 32;
+  const pad = 4;
   const x = (valueX: number) => pad + valueX * (width - pad * 2);
   const y = (valueY: number) => height - pad - valueY * (height - pad * 2);
   const path = `M ${x(0)} ${y(0)} C ${x(x1)} ${y(y1)}, ${x(x2)} ${y(y2)}, ${x(1)} ${y(1)}`;
   return (
-    <svg viewBox={`0 0 ${width} ${height}`} width={width} height={height} role="img" aria-label={value} style={{ marginTop: "var(--space-16)" }}>
+    <svg className="motion-curve" viewBox={`0 0 ${width} ${height}`} width={width} height={height} role="img" aria-label={value}>
       <line x1={x(0)} y1={y(0)} x2={x(1)} y2={y(1)} stroke="var(--color-border-strong)" />
       <path d={path} fill="none" stroke="var(--color-text-primary)" strokeWidth="1.5" />
     </svg>

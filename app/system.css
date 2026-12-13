@@ -809,7 +809,7 @@ html[dir="rtl"] .motion-readout {
 .lab-section {
   position: relative;
   z-index: 0;
-  scroll-margin-top: 128px;
+  scroll-margin-top: calc(var(--topbar-height) + 64px);
   margin-top: var(--space-section);
 }
 
@@ -989,9 +989,83 @@ html[dir="rtl"] .motion-readout {
   background: var(--color-action-primary);
 }
 
+.motion-examples {
+  display: grid;
+  gap: var(--space-32);
+  margin-top: var(--space-32);
+}
+
+.motion-example {
+  display: grid;
+  gap: var(--space-12);
+  align-content: start;
+}
+
+.motion-note {
+  max-width: 36ch;
+}
+
+.motion-rows {
+  display: grid;
+  gap: var(--space-12);
+}
+
+.motion-row {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 9rem) minmax(0, 1fr);
+  gap: var(--space-12);
+  align-items: center;
+}
+
+.motion-label p + p {
+  margin-top: var(--space-2);
+}
+
+.motion-curve {
+  display: block;
+  margin-bottom: var(--space-4);
+}
+
+.motion-track {
+  position: relative;
+  height: 32px;
+  border-radius: var(--radius-8);
+  background: var(--color-bg-canvas);
+  border: var(--border-width-1) solid var(--color-border-default);
+  overflow: hidden;
+}
+
+.motion-mark,
+.motion-ghost {
+  position: absolute;
+  inset-block-start: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: var(--radius-4);
+}
+
+.motion-ghost {
+  border: var(--border-width-1) solid var(--color-border-strong);
+}
+
+.motion-mark {
+  inset-inline-start: 4px;
+  background: var(--color-action-primary);
+  transition-property: transform;
+  transition-duration: var(--row-duration);
+  transition-timing-function: var(--row-ease);
+}
+
 .motion-readout {
   margin-top: var(--space-16);
   color: var(--color-text-secondary);
+}
+
+@media (min-width: 960px) {
+  .motion-examples {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: start;
+  }
 }
 
 .filter-row,

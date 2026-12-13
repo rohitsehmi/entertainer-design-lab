@@ -122,8 +122,18 @@ h1, h2, h3, h4,
   justify-content: space-between;
   gap: var(--space-16);
   min-height: var(--topbar-height);
-  padding-inline: max(var(--grid-margin), env(safe-area-inset-left))
-    max(var(--grid-margin), env(safe-area-inset-right));
+  /* The page column is centred at --content-max. The bar uses that same start,
+     so the wordmark and the section names line up with the page title. */
+  padding-inline-start: max(
+    var(--grid-margin),
+    env(safe-area-inset-left),
+    calc((100% - var(--content-max)) / 2)
+  );
+  padding-inline-end: max(
+    var(--grid-margin),
+    env(safe-area-inset-right),
+    calc((100% - var(--content-max)) / 2)
+  );
   background: var(--color-bg-canvas);
   border-bottom: var(--border-width-1) solid var(--color-border-strong);
   grid-column: 1 / -1;
@@ -375,6 +385,11 @@ html[dir="rtl"] .motion-readout {
 
 .lab-page:has(.hero) {
   max-width: none;
+}
+
+.lab-frame:has(.hero) .lab-topbar {
+  padding-inline-start: max(var(--grid-margin), env(safe-area-inset-left));
+  padding-inline-end: max(var(--grid-margin), env(safe-area-inset-right));
 }
 
 .lab-main:has(.hero) {
@@ -762,6 +777,7 @@ html[dir="rtl"] .motion-readout {
   z-index: 1;
   display: flex;
   gap: var(--space-4);
+  margin-inline-start: calc(var(--space-12) * -1);
   overflow-x: auto;
   background: var(--color-bg-canvas);
 }
@@ -1246,6 +1262,9 @@ html[dir="rtl"] .motion-readout {
     flex-wrap: nowrap;
     gap: 0;
     margin: 0;
+    /* The link keeps its 12px hit padding. The list shifts back so the first
+       word starts on the same line as the page title. */
+    margin-inline-start: calc(var(--space-12) * -1);
   }
 
   .nav-link {
@@ -1307,6 +1326,20 @@ html[dir="rtl"] .motion-readout {
 
   .lab-frame[data-inspector="open"] {
     grid-template-columns: minmax(0, 1fr) var(--inspector-width);
+  }
+
+  .lab-frame[data-inspector="open"] .lab-topbar {
+    --column-inset: max(
+      var(--grid-margin),
+      calc((100% - var(--inspector-width) - var(--content-max)) / 2)
+    );
+    padding-inline-start: max(var(--column-inset), env(safe-area-inset-left));
+    padding-inline-end: calc(var(--inspector-width) + max(var(--column-inset), env(safe-area-inset-right)));
+  }
+
+  .lab-frame:has(.hero)[data-inspector="open"] .lab-topbar {
+    padding-inline-start: max(var(--grid-margin), env(safe-area-inset-left));
+    padding-inline-end: calc(var(--inspector-width) + max(var(--grid-margin), env(safe-area-inset-right)));
   }
 
   .lab-frame[data-inspector="open"] .lab-inspector {

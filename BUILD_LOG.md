@@ -60,6 +60,7 @@ Phase 1, the component lab, the platform lab, the motion lab and a proposed jour
 - Present, later the same evening. The foundations links pin to the top of the deck. Choosing one moves that section, and the deck stays on screen. On the foundations page the same bar still sits under the top bar.
 - Cover, later the same evening. The cover follows the EGDS cover: a dark field, the mark and marquee. in the action blue, then a large white title. The large ring and the footer are gone. The blue wash stays soft. Inter Tight would not load, so the title is Noto Sans Bold.
 - Ready for GitHub, 13 December 2026, evening. Typecheck, lint and the production build pass. `robots.txt` disallows the site, and the pages stay `noindex, nofollow`. A downloaded contract file was removed from the repo root. The repository is public: github.com/rohitsehmi/entertainer-design-lab. The live site is entertainer-design-lab.vercel.app. Phone screenshots stayed out of both.
+- The header now uses the same column as the page, so the wordmark and the section names start on the line of the page title. The overview stays full width, and the inspector still sits beside that column. `noindex` stays.
 - Present, 13 December 2026, evening. The timer, the suggested times and the keyboard line came off the slides. The first slide lists the six parts. Back and Next move them. The title no longer takes a focus ring.
 - Notes, later the same evening. Four more of Rohit’s lines are on the audit and on the product slide: iOS content sits below the hero, no dark theme was on the opened screens, accessibility breaks on a component he did not name, and VoiceOver was not tested.
 - Notes, 13 December 2026, evening. Rohit’s FigJam lines are on the audit page, each matched to an Android or iPhone screen that was opened. Unseen bugs stay unmarked.
@@ -111,7 +112,7 @@ Recorded on 9 December 2026, against the local dev server.
 
 - The Android guest session is filed on the Figma page Android, observed, and the same session is cited on the FigJam audit board. Signed-in redemption and the wallet were not opened on Android, and Android checkout was not opened. A signed-in iPhone walk is on the Figma page iOS, observed. Search, Account and a redeemed offer were not opened there. The Simulator still cannot install the App Store app.
 - Elapsed time is unknown. Do not assume the 12 hours are untouched.
-- Deployment is waiting for an explicit yes.
+- The site is live at entertainer-design-lab.vercel.app. Search engines are still asked not to index it.
 
 ## Remaining
 

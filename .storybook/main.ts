@@ -9,6 +9,11 @@ const config: StorybookConfig = {
     disableTelemetry: true,
     disableWhatsNewNotifications: true,
   },
+  async viteFinal(config) {
+    const base = process.env.STORYBOOK_BASE;
+    if (base) config.base = base.endsWith("/") ? base : `${base}/`;
+    return config;
+  },
   features: {
     sidebarOnboardingChecklist: false,
     menuOnboardingChecklist: false,

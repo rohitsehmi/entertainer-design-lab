@@ -22,7 +22,7 @@ The same TypeScript source writes CSS, DTCG, and uncompiled iOS and Android name
 
 ## Local, and not indexed
 
-The app can be deployed. `robots` is `noindex, nofollow`, and `robots.txt` disallows the whole site. That stays in place. Rohit agreed to GitHub and a live site on 13 December 2026.
+The app can be deployed. `robots` is `noindex, nofollow`, and `robots.txt` disallows the whole site. That stays in place. Rohit agreed to GitHub and a live site on 13 December 2026. On 14 December 2026 he asked for Storybook on that same site, at `/storybook`. It sends `noindex, nofollow` as well.
 
 ## Palette
 

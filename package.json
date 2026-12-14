@@ -5,7 +5,7 @@
   "scripts": {
     "tokens": "tsx scripts/emit-tokens.ts",
     "dev": "tsx scripts/emit-tokens.ts && next dev",
-    "build": "tsx scripts/emit-tokens.ts && next build",
+    "build": "tsx scripts/emit-tokens.ts && rm -rf storybook-static public/storybook && STORYBOOK_BASE=/storybook/ storybook build && mv storybook-static public/storybook && next build",
     "start": "next start",
     "lint": "eslint",
     "test": "tsx scripts/emit-tokens.ts && node --import tsx --test tests/foundations.test.ts",
